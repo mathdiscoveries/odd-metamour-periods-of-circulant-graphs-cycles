@@ -1,0 +1,74 @@
+{
+  "title": "Odd Metamour Periods of Connected Labelled Circulant Graphs",
+  "upload_type": "software",
+  "description": "Standalone Lean 4 + Mathlib (v4.35.0) formalization unconditionally classifying all connected labelled circulant graphs on ZMod p (for every integer p >= 3, prime or composite) that return to themselves on the fixed vertex set after an odd minimal period k >= 3 under the metamour (2-distance) graph operator. Across 1 compared theorem (OddCirculant.classification, backed by 200 audited public theorems including self-contained proofs of the finite Kneser theorem and sumset-atom structure), Solution.lean and the OddCirculant library prove that an odd minimal period k >= 3 occurs if and only if either p is odd, S = {d, -d} for a unit d, and k is the signed doubling order mu(p) with k odd and k >= 3, or p = 11, S = {d, -d, 2d, -2d} for a unit d, and k = 5, using zero sorry outside Challenge.lean (which intentionally holds the Palomar Comparator sorry placeholder), zero native_decide, and standard axioms {propext, Classical.choice, Quot.sound} only. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/odd-metamour-periods-of-circulant-graphs-cycles",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "circulant graphs",
+    "2-distance graph",
+    "metamour graph",
+    "Kneser theorem",
+    "additive combinatorics",
+    "math.CO",
+    "math.DS",
+    "MSC 2020: 05C76",
+    "MSC 2020: 05C25",
+    "MSC 2020: 11B13"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/odd-metamour-periods-of-circulant-graphs-cycles",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24453773",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2409.02306",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1303.3539",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BF01174162",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.dam.2022.09.020",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.4153/CMB-2016-071-6",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.5802/aif.2404",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.7151/dmgt.1125",
+      "relation": "references",
+      "resource_type": "publication-article"
+    }
+  ],
+  "notes": "Unrefereed. Generated and checked by AI systems."
+}

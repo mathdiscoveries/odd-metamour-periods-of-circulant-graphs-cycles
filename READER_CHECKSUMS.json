@@ -1,0 +1,38 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`.",
+  "files": [
+    {
+      "path": "OddCirculant/fidelity.json",
+      "source_sha256": "a69648040f345ce0ba29f6fafb7383dace998fd0ab287b2c6646c875c61cd666",
+      "source_lines": 117,
+      "reader_sha256": "736e58240a638e9a74b8b1f80c44832158f075480bf866392b922e857fd26ee6",
+      "reader_lines": 73,
+      "summary": "standalone reader metadata export; shipped source digests recomputed"
+    },
+    {
+      "path": "OddCirculant/receipt.json",
+      "source_sha256": "7161f44bb305ff463151929e72e7ffd23a5ae38270bdb7091dc3d257aa151936",
+      "source_lines": 1189,
+      "reader_sha256": "1d35d9a9bcda8a94c365ced20a030a2e36232f39d497dd71f66a3fdca49f693f",
+      "reader_lines": 1092,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "cb65de44380c074f9e7602dd8ba271f32d290ce98ad0be110cac4ef9a52d6045",
+      "source_lines": 48,
+      "reader_sha256": "cac608bcb65945cc3ef634f672710c49065db46cbf554325a9d951133e883205",
+      "reader_lines": 50,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "0af1b48c5f5daebc929ad20aebf92770a8266a3934c68e789de5f96b2941a149",
+      "source_lines": 263,
+      "reader_sha256": "ef23d0c67e0c1030d5f0ff223bc3c332ab9535f485e21d3e569af20eb16e7c3c",
+      "reader_lines": 242,
+      "summary": "standalone reader metadata export"
+    }
+  ]
+}

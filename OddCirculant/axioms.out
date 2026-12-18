@@ -1,0 +1,316 @@
+'OddMetamourPeriodsOfCirculantGraphsCycles.mem_closedSumset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.mem_twoStepSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.zero_mem_closedSumset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.mem_closedSumset_of_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.zero_notMem_twoStepSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_iterate_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.disjoint_twoStepSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.neg_mem_twoStepSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.iterate_conn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.circulantGraph_adj_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.edist_eq_two_iff_mem_twoStepSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph_circulantGraph_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph_iterate_circulantGraph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.circulantGraph_injOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.isPeriodicPt_metamour_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.minimalPeriod_metamour_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.mem_periodicPts_metamour_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.circulantGraph_connected_of_isUnit_mem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.circulantGraph_empty_not_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.pair_eq_pair_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.pair_conn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.isUnit_two_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_iterate_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.isPeriodicPt_pair_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.pair_mem_periodicPts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.isLeast_minimalPeriod_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.two_le_of_isLeast_signedDoublingSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_pair_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_doubles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_pair_doubles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.pair_notMem_periodicPts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_D0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_D1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_D2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_D3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_D4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_dilate_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_it1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_it2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_it3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_it4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_it5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_minimalPeriod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_mem_periodicPts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_conn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_dilate_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_exists_iterate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_dilate_conn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_dilate_minimalPeriod' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_dilate_metamour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.eleven_dilate_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.closedSumset_eq_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.mem_closedSumset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.insert_subset_closedSumset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.zero_notMem_twoStepSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.neg_mem_twoStepSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.card_twoStepSet_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.zero_notMem_iterate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.neg_mem_iterate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.mem_iff_of_zero_notMem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.int_eq_zero_of_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.int_eq_self_of_dvd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.int_core_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.int_core' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.zmod_two_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.prime_eq_eleven' depends on axioms: [propext]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.eq_pair_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.eq_quad_of_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.far_of_mem_twoStepSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.intCast_ne_zero_of_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.one_mem_signedDoublingSet_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.notMem_signedDoublingSet_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.five_le_of_isLeast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.odd_of_prime_of_isLeast' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.le_of_mem_signedDoublingSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddMetamourPeriodsOfCirculantGraphsCycles.odd_period_of_cycle_or_square_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OddCirculant.mem_per' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.zero_per' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.per_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.per_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.in_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.enlarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.period_subgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.period_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.period_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.period_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.period_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.coset_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.close_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.sym_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.sym_per' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.sym_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.sym_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.shift_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.involution_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.nonzero_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.shift_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.one_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.reflected_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.omit_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.sym_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.shift_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.outside_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.grow_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.period_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.forced_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.extra_is_one_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.extra_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.catch_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.no_present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.two_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.bound_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.impossible_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.strong_of_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.fibre_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.one_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.downward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.section_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.trimmed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.both_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.KneserProof.weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.kneser' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.step_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.step_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.step_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.period_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.basal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.no_extra_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.full_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.proper_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.orbit_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.odd_switch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.saturated_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.full_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.full_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.quasi_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.spreads_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.quasi_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.uniform_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.uniform_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.uniform_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.exclude_quasi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.more_than_one_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.quasi_from_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.shift_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.choose_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.two_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.three_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.disjoint_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.disjoint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.atom_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.dense_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.sparse_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.group_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.closed_per' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.within_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.off_coset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.proper_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.first_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.interval_of_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.pair_progression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.Atoms.structure_of_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.all_progressions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.small_multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.unit_of_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.connected_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.closed_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.initial_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.center_as_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.nonzero_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.restrict_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCirculant.classification' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,242 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Odd Metamour Periods of Connected Labelled Circulant Graphs"
+  description: >-
+    Standalone Lean 4 + Mathlib (v4.35.0) formalization unconditionally
+    classifying all connected labelled circulant graphs on ZMod p (for every
+    integer p >= 3, prime or composite) that return to themselves on the fixed
+    vertex set after an odd minimal period k >= 3 under the metamour
+    (2-distance) graph operator. Across 1 compared theorem
+    (OddCirculant.classification, backed by 200 explicitly listed public
+    theorems including self-contained proofs of the finite Kneser theorem and
+    sumset-atom rigidity), this formalization proves that an odd minimal period
+    k >= 3 occurs if and only if either p is odd, the connection set is
+    {d, -d} for a unit d, and k is the signed doubling order mu(p) with k odd
+    and k >= 3, or p = 11,
+    the connection set is {d, -d, 2d, -2d} for a unit d, and k = 5. Proved
+    library modules use zero sorry, zero native_decide, and standard axioms
+    only. Generated and checked by AI systems. No human mathematician has yet
+    refereed the proof.
+    https://mathdiscoveries.org/results/odd-metamour-periods-of-circulant-graphs-cycles
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.DS"]
+  msc2020: ["05C76", "05C25", "11B13"]
+
+sources:
+  - title: "Odd Metamour Periods of Connected Labelled Circulant Graphs"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/odd-metamour-periods-of-circulant-graphs-cycles"
+    type: original-proof
+    location: "https://mathdiscoveries.org/results/odd-metamour-periods-of-circulant-graphs-cycles"
+    relationship: other
+    author_endorsement: participated
+    note: >-
+      Archive record for this standalone Lean 4 + Mathlib (v4.35.0)
+      formalization proving OddCirculant.classification unconditionally for all
+      p >= 3 (both prime and composite orders) with zero sorry in Solution.lean
+      and the OddCirculant library outside Challenge.lean, zero native_decide,
+      and standard axioms only. Generated and checked by AI systems. No human
+      mathematician has yet refereed the proof.
+  - title: "Finiteness at each odd metamour period"
+    authors:
+      - "Myeongjin Kang"
+    id: "https://doi.org/10.5281/zenodo.24453773"
+    type: paper
+    location: "Zenodo (2026-11-22), doi:10.5281/zenodo.24453773"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Read in full on 2026-12-15 (paper PDF sha256 e631c98a, proof-sources zip
+      sha256 e9c76a4a): proves that each odd metamour period k admits only
+      finitely many finite connected labelled graphs (implying finiteness for
+      circulants at each odd period k), while explicitly placing structural
+      classification at other odd periods beyond its scope (Section 6) and not
+      addressing the squared 11-cycle or circulant classification.
+  - title: "Limits and Periodicity of Metamour 2-Distance Graphs"
+    authors:
+      - "William Q. Erickson"
+      - "Daniel Herden"
+      - "Jonathan Meddaugh"
+      - "Mark R. Sepanski"
+      - "M. Minyard"
+      - "K. Rosengartner"
+    id: "https://arxiv.org/abs/2409.02306"
+    type: paper
+    location: "arXiv:2409.02306 (2024)"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Studies periodicity and limit periods of the metamour (2-distance) graph
+      operator, establishes the signed doubling order mu(n) for odd cycles,
+      classifies connected period-3 graphs (C_7 and C_9), and conjectures
+      finiteness at each odd metamour period.
+  - title: "A short proof of Kneser's addition theorem for abelian groups"
+    authors:
+      - "Matt DeVos"
+    id: "https://arxiv.org/abs/1303.3539"
+    type: paper
+    location: "arXiv:1303.3539 (2013)"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Background reference for the finite Kneser sumset-inequality induction
+      pattern used in OddCirculant/Proof.lean (OddCirculant.kneser is proved
+      self-contained inside the Lean library).
+  - title: "Abschätzung der asymptotischen Dichte von Summenmengen"
+    authors:
+      - "Martin Kneser"
+    id: "https://doi.org/10.1007/BF01174162"
+    type: paper
+    location: "Math. Z. 58 (1953), 459-484, doi:10.1007/BF01174162"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Original source of Kneser's addition theorem for abelian groups (general
+      historical attribution; OddCirculant.kneser is proved self-contained
+      inside the Lean library).
+  - title: "A characterization of graphs with regular distance-2 graphs"
+    authors:
+      - "Elisabeth Gaar"
+      - "Daniel Krenn"
+    id: "https://doi.org/10.1016/j.dam.2022.09.020"
+    type: paper
+    location: "Discrete Appl. Math. 324 (2023), 181-218, doi:10.1016/j.dam.2022.09.020"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Background reference introducing the metamour graph terminology for the
+      2-distance graph and studying graphs with regular 2-distance graphs.
+  - title: "Self 2-distance graphs"
+    authors:
+      - "A. Azimi"
+      - "M. Farrokhi Derakhshandeh Ghouchan"
+    id: "https://doi.org/10.4153/CMB-2016-071-6"
+    type: paper
+    location: "Canad. Math. Bull. 60 (2017), no. 1, 26-42, doi:10.4153/CMB-2016-071-6"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Background reference on self 2-distance graphs (graphs isomorphic to
+      their own 2-distance graph).
+  - title: "Some additive applications of the isoperimetric approach"
+    authors:
+      - "Yahya Ould Hamidoune"
+    id: "https://doi.org/10.5802/aif.2404"
+    type: paper
+    location: "Ann. Inst. Fourier (Grenoble) 58 (2008), no. 6, 2007-2036, doi:10.5802/aif.2404"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      General background reference for the isoperimetric 2-atom method in
+      inverse additive combinatorics; the finite-group 2-atom rigidity needed
+      here is proved self-contained inside OddCirculant/Proof.lean.
+  - title: "A note on periodicity of the 2-distance operator"
+    authors:
+      - "Bohdan Zelinka"
+    id: "https://doi.org/10.7151/dmgt.1125"
+    type: paper
+    location: "Discuss. Math. Graph Theory 20 (2000), no. 2, 267-269, doi:10.7151/dmgt.1125"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Background reference initiating periodicity questions for the 2-distance
+      graph operator.
+  - title: "On the Periodicity of k-distance Graphs"
+    authors:
+      - "G. Demo"
+      - "D. Lund"
+      - "O. Al-saadi"
+    id: "https://arxiv.org/abs/2606.25493"
+    type: paper
+    location: "arXiv:2606.25493 (2026)"
+    relationship: background
+    author_endorsement: n/a
+    note: >-
+      Read in full on 2026-12-17 (arXiv v1, sha256 59791b05): distinguishes
+      strong periodicity (up to isomorphism) from weak periodicity
+      (label-preserving return, Definition 1), proves C_{k^p+1} has weak period
+      p under the k-distance operator (Theorem 1; C_{2^p+1} at k = 2), and does
+      not classify circulants.
+
+related_formalizations: []
+
+status:
+  scope: >-
+    Unconditionally proves OddCirculant.classification for every integer p >= 3
+    (prime or composite) in standalone pure-kernel Lean 4 + Mathlib (v4.35.0):
+    1 of 1 compared theorem in Challenge.lean / Solution.lean / comparator.json,
+    backed by 200 explicitly listed public theorems audited via #print axioms in
+    OddCirculant/Verify.lean (including self-contained proofs of the finite
+    Kneser sumset inequality OddCirculant.kneser and sumset-atom structure
+    theorem OddCirculant.Atoms.structure_of_self). Zero sorry in Solution.lean
+    and the OddCirculant library outside Challenge.lean (Challenge.lean
+    intentionally holds the Palomar Comparator sorry placeholder), zero
+    native_decide, and standard axioms [propext, Classical.choice, Quot.sound]
+    only. Even periods, fixed points (k = 1), disconnected circulants, and
+    non-circulant graphs lie outside scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      framework: "AI systems operated by the author"
+      models: []
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud VM"
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are unrecorded in this repository (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: >-
+    None on the compared theorem OddCirculant.classification; the specification
+    definitions (metamourGraph, signedDoublingSet, OddCirculant.Sym) and
+    theorem statement preserve the source formalization identically (Iff.rfl).
+    Periodicity is equality on the fixed labelled vertex set ZMod p. All 1 of 1
+    compared theorem (1 of 1 main result, 1 of 1 abstract claim) and all 3 of 3
+    specification definitions are exact in Lean 4 with zero external hypotheses
+    and zero unformalized main claims (OddCirculant/fidelity.json).
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: >-
+    Mechanically checked in the Lean 4.35.0 kernel via lake build on
+    Solution.lean, OddCirculant, OddCirculant/Sanity.lean, and
+    OddCirculant/Verify.lean (200 explicitly listed public theorems, zero sorry
+    outside Challenge.lean, zero native_decide, standard axioms only), and
+    OddCirculant/Sanity.lean (1 hypothesis-satisfiability witness, 8
+    affirmative tests, and 7 negative tests). Independent Palomar Comparator
+    verification and automated editorial review take place in the Palomar
+    submission pipeline after submission. An automated statement-fidelity
+    assessment recorded in OddCirculant/fidelity.json maps 1 of 1 formal Lean
+    theorem statement and 3 of 3 specification definitions against their
+    informal mathematical statements. No human mathematician has yet refereed
+    the proof.
+
+alignment:
+  namespace: "OddCirculant"
+  theorems:
+    - name: "classification"
+      informal: >-
+        Classification of odd minimal periods k >= 3 of connected labelled
+        circulant graphs on ZMod p (p >= 3, prime or composite) under the
+        metamour (2-distance) graph operator: exact odd minimal period k >= 3
+        occurs if and only if either p is odd, S = {d, -d} for a unit d, and k
+        is the signed doubling order mu(p) (least j >= 1 with 2^j = +-1 mod p)
+        with k odd and k >= 3, or p = 11, S = {d, -d, 2d, -2d} for a unit d,
+        and k = 5.

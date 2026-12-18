@@ -1,0 +1,52 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "OddCirculant.Sym",
+      "type": "{G : Type u_1} → [AddCommGroup G] → Finset G → Prop",
+      "value": "fun {G : Type u_1} [AddCommGroup G] (A : Finset G) => ∀ x ∈ A, -x ∈ A"
+    },
+    {
+      "equations": [
+        {
+          "name": "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph.eq_1",
+          "statement": "∀ {V : Type u_1} (G : SimpleGraph V), OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph G = SimpleGraph.fromRel fun (x y : V) => G.edist x y = 2"
+        }
+      ],
+      "kind": "def",
+      "name": "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph",
+      "type": "{V : Type u_1} → SimpleGraph V → SimpleGraph V",
+      "value": "fun {V : Type u_1} (G : SimpleGraph V) => SimpleGraph.fromRel fun (x y : V) => G.edist x y = 2"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℤ"
+      ],
+      "kind": "def",
+      "name": "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet",
+      "type": "ℕ → Set ℕ",
+      "value": "fun (n : ℕ) => {j : ℕ | 0 < j ∧ (2 ^ j ≡ 1 [ZMOD ↑n] ∨ 2 ^ j ≡ -1 [ZMOD ↑n])}",
+      "value_typed": "fun (n : ℕ) => {j : ℕ | 0 < j ∧ (2 ^ j ≡ 1 [ZMOD (↑n : ℤ)] ∨ 2 ^ j ≡ -1 [ZMOD (↑n : ℤ)])}"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "OddCirculant.Sym",
+      "details": [
+        "Sym"
+      ],
+      "kind": "shadows_library_name"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "OddCirculant.classification",
+      "statement": "∀ {p : ℕ} [NeZero p], 3 ≤ p → ∀ (S : Finset (ZMod p)), 0 ∉ S → OddCirculant.Sym S → (SimpleGraph.circulantGraph ↑S).Connected → ∀ (k : ℕ), Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph (SimpleGraph.circulantGraph ↑S) = k ∧ Odd k ∧ 3 ≤ k ↔ (∃ (d : ZMod p), IsUnit d ∧ S = {d, -d}) ∧ Odd p ∧ IsLeast (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet p) k ∧ Odd k ∧ 3 ≤ k ∨ p = 11 ∧ (∃ (d : ZMod p), IsUnit d ∧ S = {d, -d, 2 * d, -(2 * d)}) ∧ k = 5",
+      "statement_sha256": "530ba44afb9a7f6f03bee5f89bf74ae658cf4c6c09e2da8e17c1cae93171d78f",
+      "statement_typed": "∀ {p : ℕ} [NeZero p], 3 ≤ p → ∀ (S : Finset (ZMod p)), 0 ∉ S → OddCirculant.Sym S → (SimpleGraph.circulantGraph (↑S : Set (ZMod p))).Connected → ∀ (k : ℕ), Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph (SimpleGraph.circulantGraph (↑S : Set (ZMod p))) = k ∧ Odd k ∧ 3 ≤ k ↔ (∃ (d : ZMod p), IsUnit d ∧ S = {d, -d}) ∧ Odd p ∧ IsLeast (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet p) k ∧ Odd k ∧ 3 ≤ k ∨ p = 11 ∧ (∃ (d : ZMod p), IsUnit d ∧ S = {d, -d, 2 * d, -(2 * d)}) ∧ k = 5"
+    }
+  ]
+}

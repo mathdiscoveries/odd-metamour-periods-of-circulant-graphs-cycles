@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
+title: "Odd Metamour Periods of Connected Labelled Circulant Graphs"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: "Apache-2.0"
+abstract: >-
+  Standalone Lean 4 + Mathlib (v4.35.0) formalization unconditionally
+  classifying all connected labelled circulant graphs on ZMod p (p >= 3, prime
+  or composite) that return to themselves after an odd minimal period k >= 3
+  under the metamour (2-distance) graph operator: either p is odd, the
+  connection set is {d, -d} for a unit d, and k is the signed doubling order
+  mu(p) with k odd and k >= 3, or p = 11, the connection set is {d, -d, 2d, -2d} for a unit d, and
+  k = 5. Across 1 compared theorem backed by 200 audited public theorems,
+  Solution.lean and the OddCirculant library compile with zero sorry outside
+  Challenge.lean, zero native_decide, and standard axioms {propext,
+  Classical.choice, Quot.sound} only. Generated and checked by AI systems. No
+  human mathematician has yet refereed the proof.

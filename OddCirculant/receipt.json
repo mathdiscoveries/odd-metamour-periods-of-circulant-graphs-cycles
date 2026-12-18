@@ -1,0 +1,1092 @@
+{
+  "status": "PASS",
+  "verify_file": "OddCirculant/Verify.lean",
+  "print_axioms_statements": 200,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "shadows_library_name",
+      "declaration": "OddCirculant.Sym",
+      "details": [
+        "Sym"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 1,
+    "exact_lean_claims": 1,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 1,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "OddCirculant",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "OddCirculant/Sanity.lean",
+  "source_files": 5,
+  "sources_sha256": "34dd8abff23fc54d1ba59669a5eec9952e2aa82c4ac29a558f955f535c934c96",
+  "per_file_sha256": {
+    "OddCirculant.lean": "6b92f87b417a62c4ae62e4b094a2670f62db8fdd4835ae389e780c603bf394d6",
+    "OddCirculant/Defs.lean": "64c83334d5c2ba96dea3fa053d0a350f5975773b60e9c0bce1504c1c2988436f",
+    "OddCirculant/Proof.lean": "63831d6163e44505caed85cb6dbcb501dcc86ab7239bf37e60c3c26e71b1a461",
+    "OddCirculant/Sanity.lean": "97e2648cb74ceca9e70f8dfb0dfae2fccc04bd6b6961318c67a0175aed2cc972",
+    "OddCirculant/Verify.lean": "49fcd051d247f5606f2ee081efe63c8d2e40658466edf23c831bc8c6a7c38662"
+  },
+  "inputs_sha256": {
+    "OddCirculant/Verify.lean": "49fcd051d247f5606f2ee081efe63c8d2e40658466edf23c831bc8c6a7c38662",
+    "OddCirculant.lean": "6b92f87b417a62c4ae62e4b094a2670f62db8fdd4835ae389e780c603bf394d6",
+    "OddCirculant/Defs.lean": "64c83334d5c2ba96dea3fa053d0a350f5975773b60e9c0bce1504c1c2988436f",
+    "OddCirculant/Proof.lean": "63831d6163e44505caed85cb6dbcb501dcc86ab7239bf37e60c3c26e71b1a461",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "5452fa736005d5bbd2298380e18d83a8bfb053635278fc93da726e011b79f3ea"
+  },
+  "per_file_code_signatures": {
+    "OddCirculant.lean": {
+      "code_sha256": "492067d38dbc7644d41c4adc0db56f8492f58162c1fbe0c570a0dd71a115eca3",
+      "code_lines": 3,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddCirculant/Defs.lean": {
+      "code_sha256": "a4bb69b1bab2b183c847f936b52705b4ec3bb50e090cf752a1755299b14a1f95",
+      "code_lines": 20,
+      "doc_slots": [
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddCirculant/Proof.lean": {
+      "code_sha256": "6555174cb3162f57e566ef3e8f6981c068568cd2178437a8435b57483c6aee9d",
+      "code_lines": 2916,
+      "doc_slots": [
+        [
+          38,
+          false,
+          "mod_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "mod_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          101,
+          false,
+          "decl_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          146,
+          false,
+          "decl_doc"
+        ],
+        [
+          169,
+          false,
+          "decl_doc"
+        ],
+        [
+          188,
+          false,
+          "decl_doc"
+        ],
+        [
+          199,
+          false,
+          "decl_doc"
+        ],
+        [
+          228,
+          false,
+          "decl_doc"
+        ],
+        [
+          241,
+          false,
+          "mod_doc"
+        ],
+        [
+          253,
+          false,
+          "decl_doc"
+        ],
+        [
+          343,
+          false,
+          "decl_doc"
+        ],
+        [
+          350,
+          false,
+          "decl_doc"
+        ],
+        [
+          368,
+          false,
+          "decl_doc"
+        ],
+        [
+          371,
+          false,
+          "decl_doc"
+        ],
+        [
+          392,
+          false,
+          "decl_doc"
+        ],
+        [
+          425,
+          false,
+          "mod_doc"
+        ],
+        [
+          475,
+          false,
+          "decl_doc"
+        ],
+        [
+          510,
+          false,
+          "decl_doc"
+        ],
+        [
+          517,
+          false,
+          "decl_doc"
+        ],
+        [
+          521,
+          false,
+          "decl_doc"
+        ],
+        [
+          533,
+          false,
+          "mod_doc"
+        ],
+        [
+          536,
+          false,
+          "decl_doc"
+        ],
+        [
+          585,
+          false,
+          "decl_doc"
+        ],
+        [
+          594,
+          false,
+          "mod_doc"
+        ],
+        [
+          616,
+          false,
+          "decl_doc"
+        ],
+        [
+          658,
+          false,
+          "mod_doc"
+        ],
+        [
+          690,
+          false,
+          "decl_doc"
+        ],
+        [
+          715,
+          false,
+          "mod_doc"
+        ],
+        [
+          717,
+          false,
+          "mod_doc"
+        ],
+        [
+          727,
+          false,
+          "decl_doc"
+        ],
+        [
+          740,
+          false,
+          "decl_doc"
+        ],
+        [
+          765,
+          false,
+          "mod_doc"
+        ],
+        [
+          785,
+          false,
+          "mod_doc"
+        ],
+        [
+          795,
+          false,
+          "decl_doc"
+        ],
+        [
+          865,
+          false,
+          "decl_doc"
+        ],
+        [
+          964,
+          false,
+          "decl_doc"
+        ],
+        [
+          989,
+          false,
+          "mod_doc"
+        ],
+        [
+          1068,
+          false,
+          "decl_doc"
+        ],
+        [
+          1112,
+          false,
+          "decl_doc"
+        ],
+        [
+          1196,
+          false,
+          "mod_doc"
+        ],
+        [
+          1309,
+          false,
+          "decl_doc"
+        ],
+        [
+          1606,
+          false,
+          "mod_doc"
+        ],
+        [
+          1725,
+          false,
+          "mod_doc"
+        ],
+        [
+          1826,
+          false,
+          "decl_doc"
+        ],
+        [
+          1862,
+          false,
+          "mod_doc"
+        ],
+        [
+          1868,
+          false,
+          "decl_doc"
+        ],
+        [
+          1869,
+          false,
+          "decl_doc"
+        ],
+        [
+          2007,
+          false,
+          "decl_doc"
+        ],
+        [
+          2020,
+          false,
+          "mod_doc"
+        ],
+        [
+          2080,
+          false,
+          "decl_doc"
+        ],
+        [
+          2266,
+          false,
+          "decl_doc"
+        ],
+        [
+          2376,
+          false,
+          "decl_doc"
+        ],
+        [
+          2464,
+          false,
+          "decl_doc"
+        ],
+        [
+          2639,
+          false,
+          "decl_doc"
+        ],
+        [
+          2712,
+          false,
+          "decl_doc"
+        ],
+        [
+          2756,
+          false,
+          "mod_doc"
+        ],
+        [
+          2841,
+          false,
+          "decl_doc"
+        ],
+        [
+          2886,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddCirculant/Sanity.lean": {
+      "code_sha256": "a05332b4c4de74422bbfe859c252b2cc10b9a113a1b285b323567d4ea29694a9",
+      "code_lines": 103,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          62,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "OddCirculant/Verify.lean": {
+      "code_sha256": "35d140501789c8f5c6c7403b86e49a014388950a525811dcc72a3c16f64af3f5",
+      "code_lines": 202,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "5452fa736005d5bbd2298380e18d83a8bfb053635278fc93da726e011b79f3ea",
+    "lakefile.toml": "90c10a9368eefdff9ae21fc6bcb218af3e56a936f0b4c8041d7ab155d789e682"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "OddCirculant.Sanity.sanity_metamourGraph_irrefl",
+      "OddCirculant.Sanity.classification_nonvacuous",
+      "OddCirculant.Sanity.sanity_sym_neg",
+      "OddCirculant.Sanity.sanity_isLeast_signedDoublingSet_7",
+      "OddCirculant.Sanity.sanity_signedDoublingSet_neg_zero",
+      "OddCirculant.Sanity.sanity_signedDoublingSet_neg_two",
+      "OddCirculant.Sanity.sanity_metamourGraph_pos",
+      "OddCirculant.Sanity.sanity_signedDoublingSet_pos_5",
+      "OddCirculant.Sanity.sanity_classification_square11",
+      "OddCirculant.Sanity.sanity_classification_cycle7",
+      "OddCirculant.Sanity.sanity_signedDoublingSet_neg_one",
+      "OddCirculant.Sanity.sanity_signedDoublingSet_pos_7",
+      "OddCirculant.Sanity.sanity_metamourGraph_neg",
+      "OddCirculant.Sanity.sanity_signedDoublingSet_empty_two",
+      "OddCirculant.Sanity.sanity_sym_pos",
+      "OddCirculant.Sanity.sanity_classification_even6_neg"
+    ],
+    "nonvacuous_witnesses": 1,
+    "positive_tests": 8,
+    "negative_tests": 7,
+    "errors": []
+  },
+  "declarations_verified": 200,
+  "axioms_stdout_sha256": "941862b257abd396b90050151d9ac543a3c24662b48c23ba7bbb6891328d4e62",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "OddMetamourPeriodsOfCirculantGraphsCycles.mem_closedSumset": "∀ {n : Nat} {S : Finset (ZMod n)} {x : ZMod n},   Iff (SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.closedSumset S) x)     (Exists fun a =>       And (SetLike.instMembership.mem (Finset.instInsert.insert 0 S) a)         (Exists fun b => And (SetLike.instMembership.mem (Finset.instInsert.insert 0 S) b) (Eq (instHAdd.hAdd a b) x)))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.mem_twoStepSet": "∀ {n : Nat} {S : Finset (ZMod n)} {x : ZMod n},   Iff (SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S) x)     (And (SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.closedSumset S) x)       (And (Ne x 0) (Not (SetLike.instMembership.mem S x))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.zero_mem_closedSumset": "∀ {n : Nat} (S : Finset (ZMod n)),   SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.closedSumset S) 0",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.mem_closedSumset_of_mem": "∀ {n : Nat} {S : Finset (ZMod n)} {x : ZMod n},   SetLike.instMembership.mem S x →     SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.closedSumset S) x",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.zero_notMem_twoStepSet": "∀ {n : Nat} (S : Finset (ZMod n)),   Not (SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S) 0)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_empty": "∀ {n : Nat},   Eq (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet Finset.instEmptyCollection.emptyCollection)     Finset.instEmptyCollection.emptyCollection",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_iterate_empty": "∀ {n : Nat} (j : Nat),   Eq (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet j Finset.instEmptyCollection.emptyCollection)     Finset.instEmptyCollection.emptyCollection",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.disjoint_twoStepSet": "∀ {n : Nat} (S : Finset (ZMod n)), Disjoint S (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.neg_mem_twoStepSet": "∀ {n : Nat} {S : Finset (ZMod n)},   (∀ (s : ZMod n),       SetLike.instMembership.mem S s →         SetLike.instMembership.mem S (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s)) →     ∀ {x : ZMod n},       SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S) x →         SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S)           (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg x)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.iterate_conn": "∀ {n : Nat} {S : Finset (ZMod n)},   Not (SetLike.instMembership.mem S 0) →     (∀ (s : ZMod n),         SetLike.instMembership.mem S s →           SetLike.instMembership.mem S (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s)) →       ∀ (j : Nat),         And (Not (SetLike.instMembership.mem (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet j S) 0))           (∀ (s : ZMod n),             SetLike.instMembership.mem (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet j S) s →               SetLike.instMembership.mem (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet j S)                 (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.circulantGraph_adj_iff": "∀ {n : Nat} {S : Finset (ZMod n)},   Not (SetLike.instMembership.mem S 0) →     (∀ (s : ZMod n),         SetLike.instMembership.mem S s →           SetLike.instMembership.mem S (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s)) →       ∀ (x y : ZMod n),         Iff ((SimpleGraph.circulantGraph (Finset.instSetLike.coe S)).Adj x y)           (SetLike.instMembership.mem S (instHSub.hSub y x))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.edist_eq_two_iff_mem_twoStepSet": "∀ {n : Nat} {S : Finset (ZMod n)},   Not (SetLike.instMembership.mem S 0) →     (∀ (s : ZMod n),         SetLike.instMembership.mem S s →           SetLike.instMembership.mem S (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s)) →       ∀ (x y : ZMod n),         Iff (Eq ((SimpleGraph.circulantGraph (Finset.instSetLike.coe S)).edist x y) 2)           (SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S) (instHSub.hSub y x))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph_circulantGraph_eq": "∀ {n : Nat} {S : Finset (ZMod n)},   Not (SetLike.instMembership.mem S 0) →     (∀ (s : ZMod n),         SetLike.instMembership.mem S s →           SetLike.instMembership.mem S (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s)) →       Eq         (OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph           (SimpleGraph.circulantGraph (Finset.instSetLike.coe S)))         (SimpleGraph.circulantGraph (Finset.instSetLike.coe (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S)))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph_iterate_circulantGraph": "∀ {n : Nat} {S : Finset (ZMod n)},   Not (SetLike.instMembership.mem S 0) →     (∀ (s : ZMod n),         SetLike.instMembership.mem S s →           SetLike.instMembership.mem S (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s)) →       ∀ (j : Nat),         Eq           (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph j             (SimpleGraph.circulantGraph (Finset.instSetLike.coe S)))           (SimpleGraph.circulantGraph             (Finset.instSetLike.coe (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet j S)))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.circulantGraph_injOn": "∀ {n : Nat} {S T : Finset (ZMod n)},   Not (SetLike.instMembership.mem S 0) →     (∀ (s : ZMod n),         SetLike.instMembership.mem S s →           SetLike.instMembership.mem S (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s)) →       Not (SetLike.instMembership.mem T 0) →         (∀ (t : ZMod n),             SetLike.instMembership.mem T t →               SetLike.instMembership.mem T (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg t)) →           Eq (SimpleGraph.circulantGraph (Finset.instSetLike.coe S))               (SimpleGraph.circulantGraph (Finset.instSetLike.coe T)) →             Eq S T",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.isPeriodicPt_metamour_iff": "∀ {n : Nat} {S : Finset (ZMod n)},   Not (SetLike.instMembership.mem S 0) →     (∀ (s : ZMod n),         SetLike.instMembership.mem S s →           SetLike.instMembership.mem S (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s)) →       ∀ (j : Nat),         Iff           (Function.IsPeriodicPt OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph j             (SimpleGraph.circulantGraph (Finset.instSetLike.coe S)))           (Function.IsPeriodicPt OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet j S)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.minimalPeriod_metamour_eq": "∀ {n : Nat} {S : Finset (ZMod n)},   Not (SetLike.instMembership.mem S 0) →     (∀ (s : ZMod n),         SetLike.instMembership.mem S s →           SetLike.instMembership.mem S (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s)) →       Eq         (Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph           (SimpleGraph.circulantGraph (Finset.instSetLike.coe S)))         (Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.mem_periodicPts_metamour_iff": "∀ {n : Nat} {S : Finset (ZMod n)},   Not (SetLike.instMembership.mem S 0) →     (∀ (s : ZMod n),         SetLike.instMembership.mem S s →           SetLike.instMembership.mem S (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s)) →       Iff         (Set.instMembership.mem (Function.periodicPts OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph)           (SimpleGraph.circulantGraph (Finset.instSetLike.coe S)))         (Set.instMembership.mem (Function.periodicPts OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet) S)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.circulantGraph_connected_of_isUnit_mem": "∀ {n : Nat} {S : Finset (ZMod n)} {c : ZMod n},   IsUnit c → SetLike.instMembership.mem S c → (SimpleGraph.circulantGraph (Finset.instSetLike.coe S)).Connected",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.circulantGraph_empty_not_connected": "∀ {n : Nat},   instLENat.le 2 n →     Not (SimpleGraph.circulantGraph (Finset.instSetLike.coe Finset.instEmptyCollection.emptyCollection)).Connected",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.pair_eq_pair_iff": "∀ {n : Nat} {x y : ZMod n},   Iff     (Eq       (Finset.instInsert.insert y         (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg y)))       (Finset.instInsert.insert x         (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg x))))     (Or (Eq y x) (Eq y (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg x)))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.pair_conn": "∀ {n : Nat} {a : ZMod n},   Ne a 0 →     And       (Not         (SetLike.instMembership.mem           (Finset.instInsert.insert a             (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a)))           0))       (∀ (s : ZMod n),         SetLike.instMembership.mem             (Finset.instInsert.insert a               (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a)))             s →           SetLike.instMembership.mem             (Finset.instInsert.insert a               (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a)))             (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.isUnit_two_of_odd": "∀ {n : Nat}, Odd n → IsUnit 2",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_pair": "∀ {n : Nat},   instLENat.le 5 n →     Odd n →       ∀ {a : ZMod n},         IsUnit a →           Eq             (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet               (Finset.instInsert.insert a                 (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a))))             (Finset.instInsert.insert (instHMul.hMul 2 a)               (Finset.instSingleton.singleton                 (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 a))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_iterate_pair": "∀ {n : Nat},   instLENat.le 5 n →     Odd n →       ∀ {a : ZMod n},         IsUnit a →           ∀ (j : Nat),             Eq               (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet j                 (Finset.instInsert.insert a                   (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a))))               (Finset.instInsert.insert (instHMul.hMul (instHPow.hPow 2 j) a)                 (Finset.instSingleton.singleton                   (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul (instHPow.hPow 2 j) a))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.isPeriodicPt_pair_iff": "∀ {n : Nat},   instLENat.le 5 n →     Odd n →       ∀ {a : ZMod n},         IsUnit a →           ∀ (j : Nat),             Iff               (Function.IsPeriodicPt OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet j                 (Finset.instInsert.insert a                   (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a))))               (Or (n.cast.ModEq (instHPow.hPow 2 j) 1) (n.cast.ModEq (instHPow.hPow 2 j) (-1)))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.pair_mem_periodicPts": "∀ {n : Nat},   instLENat.le 5 n →     Odd n →       ∀ {a : ZMod n},         IsUnit a →           Set.instMembership.mem (Function.periodicPts OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet)             (Finset.instInsert.insert a               (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a)))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.isLeast_minimalPeriod_pair": "∀ {n : Nat},   instLENat.le 5 n →     Odd n →       ∀ {a : ZMod n},         IsUnit a →           IsLeast (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet n)             (Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet               (Finset.instInsert.insert a                 (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.two_le_of_isLeast_signedDoublingSet": "∀ {n : Nat},   instLENat.le 5 n →     ∀ {m : Nat}, IsLeast (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet n) m → instLENat.le 2 m",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_pair_three": "∀ (b : ZMod 3),   Ne b 0 →     Eq       (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet         (Finset.instInsert.insert b           (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg b))))       Finset.instEmptyCollection.emptyCollection",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_doubles": "∀ {n : Nat} {T : Finset (ZMod n)},   (∀ (x : ZMod n), SetLike.instMembership.mem T x → Exists fun y => Eq x (instHMul.hMul 2 y)) →     ∀ (x : ZMod n),       SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet T) x →         Exists fun y => Eq x (instHMul.hMul 2 y)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet_pair_doubles": "∀ {n : Nat} (a x : ZMod n),   SetLike.instMembership.mem       (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet         (Finset.instInsert.insert a           (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a))))       x →     Exists fun y => Eq x (instHMul.hMul 2 y)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.pair_notMem_periodicPts": "∀ {n : Nat},   Or (And (instLENat.le 3 n) (Even n)) (Eq n 3) →     ∀ {a : ZMod n},       IsUnit a →         Not           (Set.instMembership.mem (Function.periodicPts OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet)             (Finset.instInsert.insert a               (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_D0": "Eq   (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet     (Finset.instInsert.insert 1       (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2))))))   (Finset.instInsert.insert 3     (Finset.instInsert.insert (-3) (Finset.instInsert.insert 4 (Finset.instSingleton.singleton (-4)))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_D1": "Eq   (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet     (Finset.instInsert.insert 3       (Finset.instInsert.insert (-3) (Finset.instInsert.insert 4 (Finset.instSingleton.singleton (-4))))))   (Finset.instInsert.insert 1     (Finset.instInsert.insert (-1) (Finset.instInsert.insert 5 (Finset.instSingleton.singleton (-5)))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_D2": "Eq   (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet     (Finset.instInsert.insert 1       (Finset.instInsert.insert (-1) (Finset.instInsert.insert 5 (Finset.instSingleton.singleton (-5))))))   (Finset.instInsert.insert 2     (Finset.instInsert.insert (-2) (Finset.instInsert.insert 4 (Finset.instSingleton.singleton (-4)))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_D3": "Eq   (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet     (Finset.instInsert.insert 2       (Finset.instInsert.insert (-2) (Finset.instInsert.insert 4 (Finset.instSingleton.singleton (-4))))))   (Finset.instInsert.insert 3     (Finset.instInsert.insert (-3) (Finset.instInsert.insert 5 (Finset.instSingleton.singleton (-5)))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_D4": "Eq   (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet     (Finset.instInsert.insert 3       (Finset.instInsert.insert (-3) (Finset.instInsert.insert 5 (Finset.instSingleton.singleton (-5))))))   (Finset.instInsert.insert 1     (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2)))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_dilate_four": "Eq   (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet     (Finset.instInsert.insert 1       (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2))))))   (Finset.image (fun x => instHMul.hMul 4 x)     (Finset.instInsert.insert 1       (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2))))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_it1": "Eq   (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet 1     (Finset.instInsert.insert 1       (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2))))))   (Finset.instInsert.insert 3     (Finset.instInsert.insert (-3) (Finset.instInsert.insert 4 (Finset.instSingleton.singleton (-4)))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_it2": "Eq   (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet 2     (Finset.instInsert.insert 1       (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2))))))   (Finset.instInsert.insert 1     (Finset.instInsert.insert (-1) (Finset.instInsert.insert 5 (Finset.instSingleton.singleton (-5)))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_it3": "Eq   (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet 3     (Finset.instInsert.insert 1       (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2))))))   (Finset.instInsert.insert 2     (Finset.instInsert.insert (-2) (Finset.instInsert.insert 4 (Finset.instSingleton.singleton (-4)))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_it4": "Eq   (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet 4     (Finset.instInsert.insert 1       (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2))))))   (Finset.instInsert.insert 3     (Finset.instInsert.insert (-3) (Finset.instInsert.insert 5 (Finset.instSingleton.singleton (-5)))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_it5": "Eq   (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet 5     (Finset.instInsert.insert 1       (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2))))))   (Finset.instInsert.insert 1     (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2)))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_minimalPeriod": "Eq   (Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet     (Finset.instInsert.insert 1       (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2))))))   5",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_mem_periodicPts": "Set.instMembership.mem (Function.periodicPts OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet)   (Finset.instInsert.insert 1     (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2)))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_conn": "And   (Not     (SetLike.instMembership.mem       (Finset.instInsert.insert 1         (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2)))))       0))   (∀ (s : ZMod 11),     SetLike.instMembership.mem         (Finset.instInsert.insert 1           (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2)))))         s →       SetLike.instMembership.mem         (Finset.instInsert.insert 1           (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2)))))         (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_dilate_cases": "∀ (c : ZMod 11),   Ne c 0 →     Or       (Eq         (Finset.instInsert.insert c           (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)             (Finset.instInsert.insert (instHMul.hMul 2 c)               (Finset.instSingleton.singleton                 (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c))))))         (Finset.instInsert.insert 1           (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2))))))       (Or         (Eq           (Finset.instInsert.insert c             (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)               (Finset.instInsert.insert (instHMul.hMul 2 c)                 (Finset.instSingleton.singleton                   (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c))))))           (Finset.instInsert.insert 3             (Finset.instInsert.insert (-3) (Finset.instInsert.insert 4 (Finset.instSingleton.singleton (-4))))))         (Or           (Eq             (Finset.instInsert.insert c               (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)                 (Finset.instInsert.insert (instHMul.hMul 2 c)                   (Finset.instSingleton.singleton                     (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c))))))             (Finset.instInsert.insert 1               (Finset.instInsert.insert (-1) (Finset.instInsert.insert 5 (Finset.instSingleton.singleton (-5))))))           (Or             (Eq               (Finset.instInsert.insert c                 (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)                   (Finset.instInsert.insert (instHMul.hMul 2 c)                     (Finset.instSingleton.singleton                       (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c))))))               (Finset.instInsert.insert 2                 (Finset.instInsert.insert (-2) (Finset.instInsert.insert 4 (Finset.instSingleton.singleton (-4))))))             (Eq               (Finset.instInsert.insert c                 (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)                   (Finset.instInsert.insert (instHMul.hMul 2 c)                     (Finset.instSingleton.singleton                       (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c))))))               (Finset.instInsert.insert 3                 (Finset.instInsert.insert (-3) (Finset.instInsert.insert 5 (Finset.instSingleton.singleton (-5)))))))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_exists_iterate": "∀ {c : ZMod 11},   IsUnit c →     Exists fun j =>       Eq         (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet j           (Finset.instInsert.insert 1             (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2))))))         (Finset.instInsert.insert c           (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)             (Finset.instInsert.insert (instHMul.hMul 2 c)               (Finset.instSingleton.singleton                 (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c))))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_range": "Eq   (Set.range fun j =>     Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet j       (Finset.instInsert.insert 1         (Finset.instInsert.insert (-1) (Finset.instInsert.insert 2 (Finset.instSingleton.singleton (-2))))))   (Set.ofPred fun T =>     Exists fun c =>       And (IsUnit c)         (Eq T           (Finset.instInsert.insert c             (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)               (Finset.instInsert.insert (instHMul.hMul 2 c)                 (Finset.instSingleton.singleton                   (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c))))))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_dilate_conn": "∀ {c : ZMod 11},   IsUnit c →     And       (Not         (SetLike.instMembership.mem           (Finset.instInsert.insert c             (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)               (Finset.instInsert.insert (instHMul.hMul 2 c)                 (Finset.instSingleton.singleton                   (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c))))))           0))       (∀ (s : ZMod 11),         SetLike.instMembership.mem             (Finset.instInsert.insert c               (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)                 (Finset.instInsert.insert (instHMul.hMul 2 c)                   (Finset.instSingleton.singleton                     (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c))))))             s →           SetLike.instMembership.mem             (Finset.instInsert.insert c               (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)                 (Finset.instInsert.insert (instHMul.hMul 2 c)                   (Finset.instSingleton.singleton                     (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c))))))             (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_dilate_minimalPeriod": "∀ {c : ZMod 11},   IsUnit c →     Eq       (Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet         (Finset.instInsert.insert c           (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)             (Finset.instInsert.insert (instHMul.hMul 2 c)               (Finset.instSingleton.singleton                 (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c)))))))       5",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_dilate_metamour": "∀ {c : ZMod 11},   IsUnit c →     Eq       (Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph         (SimpleGraph.circulantGraph           (Finset.instSetLike.coe             (Finset.instInsert.insert c               (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)                 (Finset.instInsert.insert (instHMul.hMul 2 c)                   (Finset.instSingleton.singleton                     (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c)))))))))       5",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.eleven_dilate_connected": "∀ {c : ZMod 11},   IsUnit c →     (SimpleGraph.circulantGraph         (Finset.instSetLike.coe           (Finset.instInsert.insert c             (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)               (Finset.instInsert.insert (instHMul.hMul 2 c)                 (Finset.instSingleton.singleton                   (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c)))))))).Connected",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.closedSumset_eq_add": "∀ {p : Nat} (S : Finset (ZMod p)),   Eq (OddMetamourPeriodsOfCirculantGraphsCycles.closedSumset S)     (instHAdd.hAdd (Finset.instInsert.insert 0 S) (Finset.instInsert.insert 0 S))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.mem_closedSumset": "∀ {p : Nat} {S : Finset (ZMod p)} {x : ZMod p},   Iff (SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.closedSumset S) x)     (Exists fun a =>       And (SetLike.instMembership.mem (Finset.instInsert.insert 0 S) a)         (Exists fun b => And (SetLike.instMembership.mem (Finset.instInsert.insert 0 S) b) (Eq (instHAdd.hAdd a b) x)))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.insert_subset_closedSumset": "∀ {p : Nat} (S : Finset (ZMod p)),   Finset.instPartialOrder.le (Finset.instInsert.insert 0 S) (OddMetamourPeriodsOfCirculantGraphsCycles.closedSumset S)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.zero_notMem_twoStepSet": "∀ {p : Nat} (S : Finset (ZMod p)),   Not (SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S) 0)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.neg_mem_twoStepSet": "∀ {p : Nat} {S : Finset (ZMod p)},   (∀ (s : ZMod p),       SetLike.instMembership.mem S s →         SetLike.instMembership.mem S (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s)) →     ∀ (x : ZMod p),       SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S) x →         SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S)           (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg x)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.card_twoStepSet_add": "∀ {p : Nat} (S : Finset (ZMod p)),   Eq (instHAdd.hAdd (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S).card (Finset.instInsert.insert 0 S).card)     (OddMetamourPeriodsOfCirculantGraphsCycles.closedSumset S).card",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.zero_notMem_iterate": "∀ {p : Nat} {S : Finset (ZMod p)},   Not (SetLike.instMembership.mem S 0) →     ∀ (i : Nat),       Not (SetLike.instMembership.mem (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet i S) 0)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.neg_mem_iterate": "∀ {p : Nat} {S : Finset (ZMod p)},   (∀ (s : ZMod p),       SetLike.instMembership.mem S s →         SetLike.instMembership.mem S (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg s)) →     ∀ (i : Nat) (x : ZMod p),       SetLike.instMembership.mem (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet i S) x →         SetLike.instMembership.mem (Nat.iterate OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet i S)           (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg x)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.mem_iff_of_zero_notMem": "∀ {p : Nat} {S : Finset (ZMod p)},   Not (SetLike.instMembership.mem S 0) →     ∀ (x : ZMod p),       Iff (SetLike.instMembership.mem S x) (And (SetLike.instMembership.mem (Finset.instInsert.insert 0 S) x) (Ne x 0))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.int_eq_zero_of_dvd": "∀ {P x : Int},   Int.instLTInt.lt 0 P → Int.instDvd.dvd P x → Int.instLTInt.lt (Int.instNegInt.neg P) x → Int.instLTInt.lt x P → Eq x 0",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.int_eq_self_of_dvd": "∀ {P x : Int},   Int.instLTInt.lt 0 P → Int.instDvd.dvd P x → Int.instLTInt.lt 0 x → Int.instLTInt.lt x (instHMul.hMul 2 P) → Eq x P",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.int_core_pos": "∀ {P u τ : Int},   Int.instLEInt.le 1 u →     Int.instLEInt.le (instHAdd.hAdd (instHMul.hMul 4 u) 3) P →       Int.instLTInt.lt u τ →         Int.instLEInt.le τ (instHMul.hMul 2 u) →           (∀ (m : Int),               Int.instLEInt.le 1 m →                 Int.instLEInt.le m u →                   Exists fun jm =>                     And (OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.Far u jm)                       (Int.instDvd.dvd P (instHSub.hSub (instHMul.hMul m τ) jm))) →             Or (Eq u 1) (And (Eq u 2) (And (Int.instLEInt.le 9 P) (Int.instLEInt.le P 12)))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.int_core": "∀ {P u j : Int},   Int.instLEInt.le 1 u →     Int.instLEInt.le (instHAdd.hAdd (instHMul.hMul 4 u) 3) P →       OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.Far u j →         (∀ (m : Int),             Int.instLEInt.le 1 m →               Int.instLEInt.le m u →                 Exists fun jm =>                   And (OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.Far u jm)                     (Int.instDvd.dvd P (instHSub.hSub (instHMul.hMul m j) jm))) →           Or (Eq u 1) (And (Eq u 2) (And (Int.instLEInt.le 9 P) (Int.instLEInt.le P 12)))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.zmod_two_cases": "∀ (a b : ZMod 2), Ne a 0 → Or (Eq b 0) (Eq b a)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.prime_eq_eleven": "∀ {q : Nat}, Nat.Prime q → instLENat.le 9 q → instLENat.le q 12 → Eq q 11",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.eq_pair_of_image": "∀ {p : Nat} {S : Finset (ZMod p)},   Not (SetLike.instMembership.mem S 0) →     ∀ {d : ZMod p},       Ne d 0 →         ∀ {u : Nat},           Eq u 1 →             Eq (Finset.instInsert.insert 0 S)                 (Finset.image (fun j => instHMul.hMul j.cast d) (Finset.Icc (Int.instNegInt.neg u.cast) u.cast)) →               Eq S                 (Finset.instInsert.insert d                   (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg d)))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.eq_quad_of_image": "∀ {p : Nat} {S : Finset (ZMod p)},   Not (SetLike.instMembership.mem S 0) →     ∀ {d : ZMod p},       Ne d 0 →         Ne (instHMul.hMul 2 d) 0 →           ∀ {u : Nat},             Eq u 2 →               Eq (Finset.instInsert.insert 0 S)                   (Finset.image (fun j => instHMul.hMul j.cast d) (Finset.Icc (Int.instNegInt.neg u.cast) u.cast)) →                 Eq S                   (Finset.instInsert.insert d                     (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg d)                       (Finset.instInsert.insert (instHMul.hMul 2 d)                         (Finset.instSingleton.singleton                           (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 d))))))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.far_of_mem_twoStepSet": "∀ {p : Nat} {S : Finset (ZMod p)} {d : ZMod p} {u : Nat},   Eq (Finset.instInsert.insert 0 S)       (Finset.image (fun j => instHMul.hMul j.cast d) (Finset.Icc (Int.instNegInt.neg u.cast) u.cast)) →     ∀ {x : ZMod p},       SetLike.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S) x →         Exists fun j =>           And (OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.Far u.cast j) (Eq x (instHMul.hMul j.cast d))",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.intCast_ne_zero_of_lt": "∀ {p : Nat} {m : Int}, Int.instLTInt.lt 0 m → Int.instLTInt.lt m p.cast → Ne m.cast 0",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.one_mem_signedDoublingSet_three": "Set.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet 3) 1",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.notMem_signedDoublingSet_two": "∀ (j : Nat), Not (Set.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet 2) j)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.five_le_of_isLeast": "∀ {n k : Nat},   instLENat.le 2 n →     Ne n 4 →       IsLeast (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet n) k → instLENat.le 3 k → instLENat.le 5 n",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.odd_of_prime_of_isLeast": "∀ {p k : Nat}, Nat.Prime p → IsLeast (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet p) k → Odd p",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.le_of_mem_signedDoublingSet": "∀ {n k : Nat},   Set.instMembership.mem (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet n) k →     instLENat.le n (instHAdd.hAdd (instHPow.hPow 2 k) 1)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.odd_period_of_cycle_or_square_aux": "∀ (n : Nat),   instLENat.le 3 n →     ∀ (S : Finset (ZMod n)) (k : Nat),       Or           (And             (Exists fun a =>               And (IsUnit a)                 (Eq S                   (Finset.instInsert.insert a                     (Finset.instSingleton.singleton (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a)))))             (And (Odd n)               (And (IsLeast (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet n) k)                 (And (Odd k) (instLENat.le 3 k)))))           (And (Eq n 11)             (And               (Exists fun c =>                 And (IsUnit c)                   (Eq S                     (Finset.instInsert.insert c                       (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg c)                         (Finset.instInsert.insert (instHMul.hMul 2 c)                           (Finset.instSingleton.singleton                             (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 c))))))))               (Eq k 5))) →         And           (Eq             (Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph               (SimpleGraph.circulantGraph (Finset.instSetLike.coe S)))             k)           (And (Odd k) (instLENat.le 3 k))",
+      "OddCirculant.mem_per": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {T : Finset G} {a : G},   Iff (SetLike.instMembership.mem (OddCirculant.per T) a)     (∀ (v : G), Iff (SetLike.instMembership.mem T (instHAdd.hAdd v a)) (SetLike.instMembership.mem T v))",
+      "OddCirculant.zero_per": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] (T : Finset G),   SetLike.instMembership.mem (OddCirculant.per T) 0",
+      "OddCirculant.per_add": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {T : Finset G} {a b : G},   SetLike.instMembership.mem (OddCirculant.per T) a →     SetLike.instMembership.mem (OddCirculant.per T) b →       SetLike.instMembership.mem (OddCirculant.per T) (instHAdd.hAdd a b)",
+      "OddCirculant.per_neg": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {T : Finset G} {a : G},   SetLike.instMembership.mem (OddCirculant.per T) a →     SetLike.instMembership.mem (OddCirculant.per T) (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg a)",
+      "OddCirculant.absorb": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {A : Finset G} {a b : G},   SetLike.instMembership.mem A a →     SetLike.instMembership.mem (OddCirculant.per A) b → SetLike.instMembership.mem A (instHAdd.hAdd a b)",
+      "OddCirculant.in_left": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A B : Finset G} {a b : G},   SetLike.instMembership.mem A a →     SetLike.instMembership.mem B b → SetLike.instMembership.mem (instHAdd.hAdd A B) (instHAdd.hAdd a b)",
+      "OddCirculant.grow": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A B : Finset G},   SetLike.instMembership.mem B 0 → Finset.instPartialOrder.le A (instHAdd.hAdd A B)",
+      "OddCirculant.enlarge": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A B X Y : Finset G},   Finset.instPartialOrder.le A B →     Finset.instPartialOrder.le X Y → Finset.instPartialOrder.le (instHAdd.hAdd A X) (instHAdd.hAdd B Y)",
+      "OddCirculant.saturate": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {H T : Finset G},   Finset.instPartialOrder.le H (OddCirculant.per T) → Finset.instPartialOrder.le (instHAdd.hAdd T H) T",
+      "OddCirculant.saturated": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] (T : Finset G),   Eq (instHAdd.hAdd T (OddCirculant.per T)) T",
+      "OddCirculant.period_subgroup": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] (T : Finset G),   Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per (OddCirculant.per T))",
+      "OddCirculant.period_sum": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {A B H : Finset G},   Finset.instPartialOrder.le H (OddCirculant.per A) →     Finset.instPartialOrder.le H (OddCirculant.per (instHAdd.hAdd A B))",
+      "OddCirculant.period_right": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] (A T : Finset G),   Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per (instHAdd.hAdd A (OddCirculant.per T)))",
+      "OddCirculant.period_union": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {H X Y : Finset G},   Finset.instPartialOrder.le H (OddCirculant.per X) →     Finset.instPartialOrder.le H (OddCirculant.per Y) →       Finset.instPartialOrder.le H (OddCirculant.per (Finset.instUnion.union X Y))",
+      "OddCirculant.period_diff": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {H X Y : Finset G},   Finset.instPartialOrder.le H (OddCirculant.per X) →     Finset.instPartialOrder.le H (OddCirculant.per Y) →       Finset.instPartialOrder.le H (OddCirculant.per (Finset.instSDiff.sdiff X Y))",
+      "OddCirculant.coset_gap": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {H X Y : Finset G} {x : G},   Finset.instPartialOrder.le H (OddCirculant.per X) →     Finset.instPartialOrder.le X Y →       Not (SetLike.instMembership.mem X x) →         (∀ (v : G), SetLike.instMembership.mem H v → SetLike.instMembership.mem Y (instHAdd.hAdd x v)) →           instLENat.le (instHAdd.hAdd X.card H.card) Y.card",
+      "OddCirculant.close_gap": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {H X Y : Finset G},   Finset.instPartialOrder.le H (OddCirculant.per X) →     Finset.instPartialOrder.le H (OddCirculant.per Y) →       Finset.instPartialOrder.le X Y → instLTNat.lt Y.card (instHAdd.hAdd X.card H.card) → Eq Y X",
+      "OddCirculant.sym_sum": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {X Y : Finset G},   OddCirculant.Sym X → OddCirculant.Sym Y → OddCirculant.Sym (instHAdd.hAdd X Y)",
+      "OddCirculant.sym_per": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] (T : Finset G),   OddCirculant.Sym (OddCirculant.per T)",
+      "OddCirculant.sym_diff": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {X Y : Finset G},   OddCirculant.Sym X → OddCirculant.Sym Y → OddCirculant.Sym (Finset.instSDiff.sdiff X Y)",
+      "OddCirculant.sym_step": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A : Finset G},   OddCirculant.Sym A → OddCirculant.Sym (OddCirculant.Step A)",
+      "OddCirculant.shift_card": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (z : G) (A : Finset G),   Eq (instHAdd.hAdd (Finset.instSingleton.singleton z) A).card A.card",
+      "OddCirculant.involution_unique": "∀ {Q : Type u_2} [inst : AddCommGroup Q] [Fintype Q] [IsAddCyclic Q] {x y : Q},   Ne x 0 → Ne y 0 → Eq (instHAdd.hAdd x x) 0 → Eq (instHAdd.hAdd y y) 0 → Eq x y",
+      "OddCirculant.nonzero_half": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {T : Finset G} {x y : G}   [IsAddCyclic G],   Not (SetLike.instMembership.mem (OddCirculant.per T) x) →     Not (SetLike.instMembership.mem (OddCirculant.per T) y) →       SetLike.instMembership.mem (OddCirculant.per T) (instHAdd.hAdd x x) →         SetLike.instMembership.mem (OddCirculant.per T) (instHAdd.hAdd y y) →           Exists fun v => And (SetLike.instMembership.mem (OddCirculant.per T) v) (Eq (instHAdd.hAdd x v) y)",
+      "OddCirculant.shift_mem": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {z : G} (x : G) (Y : Finset G),   Iff (SetLike.instMembership.mem (instHAdd.hAdd (Finset.instSingleton.singleton x) Y) z)     (Exists fun y => And (SetLike.instMembership.mem Y y) (Eq (instHAdd.hAdd x y) z))",
+      "OddCirculant.one_coset": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {T Y : Finset G} {y : G},   Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per Y) →     SetLike.instMembership.mem Y y →       instLTNat.lt Y.card (instHAdd.hAdd (OddCirculant.per T).card (OddCirculant.per T).card) →         Eq Y (instHAdd.hAdd (Finset.instSingleton.singleton y) (OddCirculant.per T))",
+      "OddCirculant.reflected_coset": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {T : Finset G} {y : G},   SetLike.instMembership.mem (instHAdd.hAdd (Finset.instSingleton.singleton y) (OddCirculant.per T))       (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg y) →     SetLike.instMembership.mem (OddCirculant.per T) (instHAdd.hAdd y y)",
+      "OddCirculant.omit_involution": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {T : Finset G} {z : G}   [IsAddCyclic G],   OddCirculant.Sym T →     Ne T Finset.univ →       SetLike.instMembership.mem T 0 →         instLTNat.lt (Finset.instSDiff.sdiff Finset.univ T).card             (instHAdd.hAdd (OddCirculant.per T).card (OddCirculant.per T).card) →           Not (SetLike.instMembership.mem (OddCirculant.per T) z) →             SetLike.instMembership.mem (OddCirculant.per T) (instHAdd.hAdd z z) → Not (SetLike.instMembership.mem T z)",
+      "OddCirculant.sym_union": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {C H : Finset G},   OddCirculant.Sym C → OddCirculant.Sym H → OddCirculant.Sym (Finset.instUnion.union C H)",
+      "OddCirculant.shift_subset": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {C X Y : Finset G} {z : G},   SetLike.instMembership.mem X z →     Finset.instPartialOrder.le C Y →       Finset.instPartialOrder.le (instHAdd.hAdd (Finset.instSingleton.singleton z) C) (instHAdd.hAdd X Y)",
+      "OddCirculant.outside_shift": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {C D : Finset G} {z : G},   OddCirculant.Sym C →     Not (SetLike.instMembership.mem (instHAdd.hAdd C D) z) →       Disjoint D (instHAdd.hAdd (Finset.instSingleton.singleton z) C)",
+      "OddCirculant.grow_right": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {X Y : Finset G},   SetLike.instMembership.mem X 0 → Finset.instPartialOrder.le Y (instHAdd.hAdd X Y)",
+      "OddCirculant.period_lift": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {F T X : Finset G} [inst_2 : Fintype G],   Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per F) →     Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per X) →       instLTNat.lt (instHAdd.hAdd X (OddCirculant.per F)).card (instHAdd.hAdd X.card (OddCirculant.per T).card) →         Eq (instHAdd.hAdd X (OddCirculant.per F)) X",
+      "OddCirculant.forced_period": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {C D T X : Finset G} {z : G} [inst_2 : Fintype G],   OddCirculant.Kneser G →     C.Nonempty →       X.Nonempty →         Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per C) →           Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per D) →             Finset.instPartialOrder.le (OddCirculant.per T) D →               Eq (Finset.instSDiff.sdiff D C) (OddCirculant.per T) →                 Finset.instPartialOrder.le D (instHAdd.hAdd X (OddCirculant.per T)) →                   instLTNat.lt (instHAdd.hAdd C X).card                       (instHAdd.hAdd (instHAdd.hAdd C.card D.card) (OddCirculant.per T).card) →                     SetLike.instMembership.mem X z →                       Not (SetLike.instMembership.mem (instHAdd.hAdd D (OddCirculant.per (instHAdd.hAdd C X))) z) →                         Eq (OddCirculant.per (instHAdd.hAdd C X)) (OddCirculant.per T)",
+      "OddCirculant.extra_is_one_coset": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {C D T X : Finset G} {z : G} [inst_2 : Fintype G],   OddCirculant.Kneser G →     C.Nonempty →       Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per D) →         Finset.instPartialOrder.le D (instHAdd.hAdd X (OddCirculant.per T)) →           instLTNat.lt (instHAdd.hAdd C X).card               (instHAdd.hAdd (instHAdd.hAdd C.card D.card) (OddCirculant.per T).card) →             SetLike.instMembership.mem X z →               Not (SetLike.instMembership.mem D z) →                 Eq (OddCirculant.per (instHAdd.hAdd C X)) (OddCirculant.per T) →                   Eq (instHAdd.hAdd X (OddCirculant.per T))                     (Finset.instUnion.union D (instHAdd.hAdd (Finset.instSingleton.singleton z) (OddCirculant.per T)))",
+      "OddCirculant.extra_twice": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {D T X : Finset G} {z : G} [inst_2 : Fintype G],   OddCirculant.Sym X →     OddCirculant.Sym D →       SetLike.instMembership.mem X z →         Not (SetLike.instMembership.mem D z) →           Eq (instHAdd.hAdd X (OddCirculant.per T))               (Finset.instUnion.union D (instHAdd.hAdd (Finset.instSingleton.singleton z) (OddCirculant.per T))) →             SetLike.instMembership.mem (OddCirculant.per T) (instHAdd.hAdd z z)",
+      "OddCirculant.catch_sum": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {C D T X : Finset G} {z : G} [inst_2 : Fintype G],   Finset.instPartialOrder.le C X →     Finset.instPartialOrder.le D (instHAdd.hAdd C X) →       Eq D (Finset.instUnion.union C (OddCirculant.per T)) →         Eq (OddCirculant.per (instHAdd.hAdd C X)) (OddCirculant.per T) →           Eq (instHAdd.hAdd X (OddCirculant.per T))               (Finset.instUnion.union D (instHAdd.hAdd (Finset.instSingleton.singleton z) (OddCirculant.per T))) →             SetLike.instMembership.mem (OddCirculant.per T) (instHAdd.hAdd z z) →               SetLike.instMembership.mem (instHAdd.hAdd C X) z → Eq (instHAdd.hAdd X X) (instHAdd.hAdd C X)",
+      "OddCirculant.no_present": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {C D T X : Finset G} {z : G} [inst_2 : Fintype G],   OddCirculant.Kneser G →     Finset.instPartialOrder.le C X →       Finset.instPartialOrder.le D (instHAdd.hAdd C X) →         Eq D (Finset.instUnion.union C (OddCirculant.per T)) →           Eq (OddCirculant.per (instHAdd.hAdd C X)) (OddCirculant.per T) →             Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per D) →               Finset.instPartialOrder.le D (instHAdd.hAdd X (OddCirculant.per T)) →                 Eq (instHAdd.hAdd X (OddCirculant.per T))                     (Finset.instUnion.union D (instHAdd.hAdd (Finset.instSingleton.singleton z) (OddCirculant.per T))) →                   SetLike.instMembership.mem X z →                     Not (SetLike.instMembership.mem D z) →                       SetLike.instMembership.mem (OddCirculant.per T) (instHAdd.hAdd z z) →                         instLTNat.lt (instHAdd.hAdd X X).card (instHAdd.hAdd D.card D.card) →                           Not (SetLike.instMembership.mem (instHAdd.hAdd C X) z)",
+      "OddCirculant.two_parts": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {D : Finset G} {z : G} [inst_2 : Fintype G],   SetLike.instMembership.mem (OddCirculant.per D) (instHAdd.hAdd z z) →     Finset.instPartialOrder.le (instHAdd.hAdd D D)         (Finset.instUnion.union D (instHAdd.hAdd (Finset.instSingleton.singleton z) D)) →       Finset.instPartialOrder.le         (instHAdd.hAdd (Finset.instUnion.union D (instHAdd.hAdd (Finset.instSingleton.singleton z) D))           (Finset.instUnion.union D (instHAdd.hAdd (Finset.instSingleton.singleton z) D)))         (Finset.instUnion.union D (instHAdd.hAdd (Finset.instSingleton.singleton z) D))",
+      "OddCirculant.bound_group": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {C D T X : Finset G} {z : G} [inst_2 : Fintype G],   OddCirculant.Spans X →     OddCirculant.Sym C →       Finset.instPartialOrder.le (OddCirculant.per T) D →         Finset.instPartialOrder.le C D →           Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per D) →             Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per C) →               Finset.instPartialOrder.le D (instHAdd.hAdd C X) →                 Finset.instPartialOrder.le (instHAdd.hAdd D D) (instHAdd.hAdd C X) →                   Eq (instHAdd.hAdd X (OddCirculant.per T))                       (Finset.instUnion.union D                         (instHAdd.hAdd (Finset.instSingleton.singleton z) (OddCirculant.per T))) →                     SetLike.instMembership.mem X z →                       SetLike.instMembership.mem (OddCirculant.per T) (instHAdd.hAdd z z) →                         Not (SetLike.instMembership.mem (instHAdd.hAdd C X) z) →                           instLTNat.lt (instHAdd.hAdd C X).card                               (instHAdd.hAdd (instHAdd.hAdd C.card D.card) (OddCirculant.per T).card) →                             instLENat.le Finset.univ.card (instHAdd.hAdd D.card D.card)",
+      "OddCirculant.impossible_extra": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {C D T X : Finset G} {z : G} [inst_2 : Fintype G]   [IsAddCyclic G],   OddCirculant.Kneser G →     OddCirculant.Spans X →       OddCirculant.Sym X →         OddCirculant.Sym C →           OddCirculant.Sym T →             SetLike.instMembership.mem T 0 →               Ne T Finset.univ →                 Finset.instPartialOrder.le X T →                   C.Nonempty →                     Finset.instPartialOrder.le C X →                       Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per C) →                         Eq D (Finset.instUnion.union C (OddCirculant.per T)) →                           Eq (Finset.instSDiff.sdiff D C) (OddCirculant.per T) →                             Finset.instPartialOrder.le D (instHAdd.hAdd X (OddCirculant.per T)) →                               Finset.instPartialOrder.le D (instHAdd.hAdd C X) →                                 Finset.instPartialOrder.le (instHAdd.hAdd D D) (instHAdd.hAdd C X) →                                   instLTNat.lt (instHAdd.hAdd X X).card                                       (instHAdd.hAdd (instHAdd.hAdd C.card D.card) (OddCirculant.per T).card) →                                     Eq D.card (instHAdd.hAdd C.card (OddCirculant.per T).card) →                                       instLTNat.lt (instHAdd.hAdd D.card D.card)                                           (instHAdd.hAdd (instHAdd.hAdd T.card (OddCirculant.per T).card)                                             (OddCirculant.per T).card) →                                         SetLike.instMembership.mem X z →                                           Not                                               (SetLike.instMembership.mem                                                 (instHAdd.hAdd D (OddCirculant.per (instHAdd.hAdd C X))) z) →                                             False",
+      "OddCirculant.KneserProof.strong_of_weak": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] (X Y : Finset G),   X.Nonempty →     Y.Nonempty →       (∀ (P Q : Finset G),           P.Nonempty →             Q.Nonempty → Eq (instHAdd.hAdd P Q).card (instHAdd.hAdd X Y).card → OddCirculant.KneserProof.Bound P Q) →         instLENat.le           (instHAdd.hAdd (instHAdd.hAdd X (OddCirculant.per (instHAdd.hAdd X Y))).card             (instHAdd.hAdd Y (OddCirculant.per (instHAdd.hAdd X Y))).card)           (instHAdd.hAdd (instHAdd.hAdd X Y).card (OddCirculant.per (instHAdd.hAdd X Y)).card)",
+      "OddCirculant.KneserProof.piece": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {H : Finset G} {a x : G},   SetLike.instMembership.mem (instHAdd.hAdd (Finset.instSingleton.singleton a) H) x →     SetLike.instMembership.mem H (instHSub.hSub x a)",
+      "OddCirculant.KneserProof.coset": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {H : Finset G} {a x : G},   SetLike.instMembership.mem H (instHSub.hSub x a) →     SetLike.instMembership.mem (instHAdd.hAdd (Finset.instSingleton.singleton a) H) x",
+      "OddCirculant.KneserProof.fibre_eq": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {C : Finset G} {a x : G},   SetLike.instMembership.mem (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C)) x →     Eq (instHAdd.hAdd (Finset.instSingleton.singleton x) (OddCirculant.per C))       (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C))",
+      "OddCirculant.KneserProof.one_shift": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] (a : G) (B : Finset G),   Eq (OddCirculant.per (instHAdd.hAdd (Finset.instSingleton.singleton a) B)) (OddCirculant.per B)",
+      "OddCirculant.KneserProof.overlap": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {A B : Finset G},   A.Nonempty →     Not (OddCirculant.KneserProof.Bound A B) →       Exists fun t =>         And (Finset.instInter.inter A (instHAdd.hAdd (Finset.instSingleton.singleton t) B)).Nonempty           (instLTNat.lt (Finset.instInter.inter A (instHAdd.hAdd (Finset.instSingleton.singleton t) B)).card A.card)",
+      "OddCirculant.KneserProof.expand": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {C D : Finset G} {a : G},   Disjoint C D →     Finset.instPartialOrder.le D (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C)) →       D.Nonempty →         instLTNat.lt D.card (OddCirculant.per C).card →           And (Eq (OddCirculant.per (Finset.instUnion.union C D)) (OddCirculant.per D))             (And (Finset.instPartialOrder.le (OddCirculant.per D) (OddCirculant.per C))               (instLTNat.lt (OddCirculant.per D).card (OddCirculant.per C).card))",
+      "OddCirculant.KneserProof.pack": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {C X Y I : Finset G} {a b z : G},   Finset.instPartialOrder.le X (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C)) →     SetLike.instMembership.mem (instHAdd.hAdd (Finset.instSingleton.singleton (instHAdd.hAdd a b)) (OddCirculant.per C))         z →       Finset.instPartialOrder.le Y (instHAdd.hAdd (Finset.instSingleton.singleton b) (OddCirculant.per C)) →         Not (SetLike.instMembership.mem (instHAdd.hAdd X Y) z) →           Finset.instPartialOrder.le I (OddCirculant.per X) →             Finset.instPartialOrder.le I (OddCirculant.per Y) →               Finset.instPartialOrder.le I (OddCirculant.per C) →                 instLTNat.lt (instHAdd.hAdd X.card Y.card) (OddCirculant.per C).card →                   instLENat.le (instHAdd.hAdd (instHAdd.hAdd X.card Y.card) I.card) (OddCirculant.per C).card",
+      "OddCirculant.KneserProof.downward": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {S C X Y U : Finset G}   {a b z : G} {e : Nat},   OddCirculant.KneserProof.Minimal e S U C →     X.Nonempty →       Y.Nonempty →         Finset.instPartialOrder.le X (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C)) →           Finset.instPartialOrder.le Y (instHAdd.hAdd (Finset.instSingleton.singleton b) (OddCirculant.per C)) →             Finset.instPartialOrder.le (instHAdd.hAdd X Y) S →               SetLike.instMembership.mem                   (instHAdd.hAdd (Finset.instSingleton.singleton (instHAdd.hAdd a b)) (OddCirculant.per C)) z →                 Not (SetLike.instMembership.mem S z) →                   And (Finset.instPartialOrder.le (OddCirculant.per (instHAdd.hAdd X Y)) (OddCirculant.per C))                     (And                       (instLTNat.lt                         (instHAdd.hAdd                           (instHAdd.hAdd (instHAdd.hAdd U (OddCirculant.per C)).card                             (instHAdd.hAdd X (OddCirculant.per (instHAdd.hAdd X Y))).card)                           (instHAdd.hAdd Y (OddCirculant.per (instHAdd.hAdd X Y))).card)                         (instHAdd.hAdd (instHAdd.hAdd U (OddCirculant.per (instHAdd.hAdd X Y))).card                           (OddCirculant.per C).card))                       (instLTNat.lt                         (instHAdd.hAdd (instHMul.hMul 2 (instHAdd.hAdd X.card Y.card))                           (instHAdd.hAdd U (OddCirculant.per C)).card)                         (instHAdd.hAdd (instHMul.hMul 2 (OddCirculant.per C).card) U.card)))",
+      "OddCirculant.KneserProof.section_card": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {C X Y I U : Finset G} {a : G},   Finset.instPartialOrder.le (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C))       (instHAdd.hAdd U (OddCirculant.per C)) →     Finset.instPartialOrder.le I (OddCirculant.per C) →       instLTNat.lt (instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd U (OddCirculant.per C)).card X.card) Y.card)           (instHAdd.hAdd (instHAdd.hAdd U I).card (OddCirculant.per C).card) →         Not           (Finset.instPartialOrder.le             (Finset.instInter.inter (instHAdd.hAdd U I)               (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C)))             (Finset.instUnion.union X Y))",
+      "OddCirculant.KneserProof.trimmed": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {A C I : Finset G} {a x : G},   Finset.instPartialOrder.le I (OddCirculant.per C) →     SetLike.instMembership.mem (instHAdd.hAdd A I) x →       SetLike.instMembership.mem (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C)) x →         SetLike.instMembership.mem           (instHAdd.hAdd             (Finset.instInter.inter A (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C))) I)           x",
+      "OddCirculant.KneserProof.opposite": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {A B C I : Finset G} {a b : G},   SetLike.instMembership.mem A a →     Finset.instPartialOrder.le I (OddCirculant.per C) →       instLTNat.lt           (instHAdd.hAdd             (instHAdd.hAdd (instHAdd.hAdd (Finset.instUnion.union A B) (OddCirculant.per C)).card               (instHAdd.hAdd                   (Finset.instInter.inter A (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C)))                   I).card)             (instHAdd.hAdd                 (Finset.instInter.inter B (instHAdd.hAdd (Finset.instSingleton.singleton b) (OddCirculant.per C)))                 I).card)           (instHAdd.hAdd (instHAdd.hAdd (Finset.instUnion.union A B) I).card (OddCirculant.per C).card) →         And (Finset.instInter.inter B (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C))).Nonempty           (Disjoint (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C))             (instHAdd.hAdd (Finset.instSingleton.singleton b) (OddCirculant.per C)))",
+      "OddCirculant.KneserProof.both_sides": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {A B C : Finset G} {a b : G},   SetLike.instMembership.mem A a →     SetLike.instMembership.mem B b →       Disjoint (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C))           (instHAdd.hAdd (Finset.instSingleton.singleton b) (OddCirculant.per C)) →         instLENat.le (instHAdd.hAdd (instHMul.hMul 2 (OddCirculant.per C).card) (Finset.instUnion.union A B).card)           (instHAdd.hAdd             (instHAdd.hAdd               (instHAdd.hAdd                 (instHAdd.hAdd (instHAdd.hAdd (Finset.instUnion.union A B) (OddCirculant.per C)).card                   (Finset.instInter.inter A                       (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C))).card)                 (Finset.instInter.inter B (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per C))).card)               (Finset.instInter.inter A (instHAdd.hAdd (Finset.instSingleton.singleton b) (OddCirculant.per C))).card)             (Finset.instInter.inter B (instHAdd.hAdd (Finset.instSingleton.singleton b) (OddCirculant.per C))).card)",
+      "OddCirculant.KneserProof.impossible": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {A B C : Finset G} {e : Nat},   OddCirculant.KneserProof.Minimal e (instHAdd.hAdd A B) (Finset.instUnion.union A B) C → False",
+      "OddCirculant.KneserProof.inner": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A B : Finset G},   Finset.instPartialOrder.le (instHAdd.hAdd (Finset.instInter.inter A B) (Finset.instUnion.union A B))     (instHAdd.hAdd A B)",
+      "OddCirculant.KneserProof.reduce": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] {A B : Finset G},   Not (OddCirculant.KneserProof.Bound A B) →     (Finset.instInter.inter A B).Nonempty →       instLTNat.lt (Finset.instInter.inter A B).card A.card →         OddCirculant.KneserProof.Smaller (instHAdd.hAdd A B) →           (∀ (P Q : Finset G),               P.Nonempty →                 Eq (instHAdd.hAdd P Q).card (instHAdd.hAdd A B).card →                   instLTNat.lt P.card A.card → OddCirculant.KneserProof.Bound P Q) →             False",
+      "OddCirculant.KneserProof.weak": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G] (n : Nat) (A B : Finset G),   A.Nonempty → Eq (instHAdd.hAdd A B).card n → OddCirculant.KneserProof.Bound A B",
+      "OddCirculant.kneser": "∀ (G : Type u_1) [inst : AddCommGroup G] [inst_1 : Fintype G] [inst_2 : DecidableEq G], OddCirculant.Kneser G",
+      "OddCirculant.step_zero": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (A : Finset G),   SetLike.instMembership.mem (OddCirculant.Step A) 0",
+      "OddCirculant.step_sum": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A : Finset G},   SetLike.instMembership.mem A 0 → Finset.instPartialOrder.le (OddCirculant.Step A) (instHAdd.hAdd A A)",
+      "OddCirculant.step_count": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A : Finset G},   SetLike.instMembership.mem A 0 →     Eq (instHAdd.hAdd (instHAdd.hAdd A A).card 1) (instHAdd.hAdd A.card (OddCirculant.Step A).card)",
+      "OddCirculant.period_lt": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A : Finset G} [inst_2 : Fintype G],   SetLike.instMembership.mem A 0 →     OddCirculant.Spans A → Ne (instHAdd.hAdd A A) Finset.univ → instLTNat.lt (OddCirculant.H A).card (OddCirculant.K A)",
+      "OddCirculant.basal_sum": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {C D T X : Finset G} [inst_2 : Fintype G],   OddCirculant.Sym C →     C.Nonempty →       Finset.instPartialOrder.le (OddCirculant.per T) (OddCirculant.per C) →         SetLike.instMembership.mem X 0 →           Finset.instPartialOrder.le C X →             Eq D (Finset.instUnion.union C (OddCirculant.per T)) →               And (Finset.instPartialOrder.le D (instHAdd.hAdd C X))                 (Finset.instPartialOrder.le (instHAdd.hAdd D D) (instHAdd.hAdd C X))",
+      "OddCirculant.no_extra_sum": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {C D X : Finset G} [inst_2 : Fintype G],   Finset.instPartialOrder.le C X →     Finset.instPartialOrder.le (instHAdd.hAdd D D) (instHAdd.hAdd C X) →       Finset.instPartialOrder.le X (instHAdd.hAdd D (OddCirculant.per (instHAdd.hAdd C X))) →         Eq (instHAdd.hAdd X X) (instHAdd.hAdd C X)",
+      "OddCirculant.propagate": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A : Finset G} [inst_2 : Fintype G] [IsAddCyclic G],   OddCirculant.Kneser G →     SetLike.instMembership.mem A 0 →       OddCirculant.Sym A →         OddCirculant.Spans A →           Ne (instHAdd.hAdd A A) Finset.univ →             OddCirculant.Spans (OddCirculant.Step A) →               instLTNat.lt (instHAdd.hAdd A A).card (instHAdd.hAdd (OddCirculant.K A) (OddCirculant.K A)) →                 instLTNat.lt (instHAdd.hAdd (OddCirculant.Step A) (OddCirculant.Step A)).card                     (instHAdd.hAdd (OddCirculant.K A) (OddCirculant.K A)) →                   And (Finset.instPartialOrder.le (OddCirculant.H A) (OddCirculant.H (OddCirculant.Step A)))                     (instLENat.le (OddCirculant.K A) (OddCirculant.K (OddCirculant.Step A)))",
+      "OddCirculant.switch": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A : Finset G} {z : G},   Ne z 0 →     SetLike.instMembership.mem (instHAdd.hAdd A A) z →       Iff (SetLike.instMembership.mem (OddCirculant.Step A) z) (Not (SetLike.instMembership.mem A z))",
+      "OddCirculant.full_twice": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A E : Finset G} [inst_2 : Fintype G],   SetLike.instMembership.mem E 0 →     Eq (OddCirculant.Step E) A → Eq (instHAdd.hAdd A A) Finset.univ → Eq (OddCirculant.Step (OddCirculant.Step A)) A",
+      "OddCirculant.proper_orbit": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {a : Nat → Finset G} {n : Nat} [inst_2 : Fintype G],   (∀ (i : Nat), Eq (a (instHAdd.hAdd i n)) (a i)) →     (∀ (i : Nat), Eq (a (instHAdd.hAdd i 1)) (OddCirculant.Step (a i))) →       instLTNat.lt 0 n →         (∀ (i : Nat), SetLike.instMembership.mem (a i) 0) →           (∀ (i : Nat), Ne (a (instHAdd.hAdd i 2)) (a i)) → ∀ (i : Nat), Ne (instHAdd.hAdd (a i) (a i)) Finset.univ",
+      "OddCirculant.orbit_spans": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {a : Nat → Finset G} {n : Nat} [inst_2 : Fintype G],   (∀ (i : Nat), Eq (a (instHAdd.hAdd i n)) (a i)) →     (∀ (i : Nat), Eq (a (instHAdd.hAdd i 1)) (OddCirculant.Step (a i))) →       instLTNat.lt 0 n →         (∀ (i : Nat), SetLike.instMembership.mem (a i) 0) →           OddCirculant.Spans (a 0) → ∀ (i : Nat), OddCirculant.Spans (a i)",
+      "OddCirculant.odd_switch": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {z : G} {a : Nat → Finset G} {n : Nat},   Odd n →     (∀ (i : Nat), Eq (a (instHAdd.hAdd i n)) (a i)) →       (∀ (i : Nat), Eq (a (instHAdd.hAdd i 1)) (OddCirculant.Step (a i))) →         ∀ (i : Nat),           (∀ (k : Nat), SetLike.instMembership.mem (instHAdd.hAdd (a (instHAdd.hAdd i k)) (a (instHAdd.hAdd i k))) z) →             Eq z 0",
+      "OddCirculant.saturated_size": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {a : Nat → Finset G} [inst_2 : Fintype G],   OddCirculant.Kneser G →     ∀ [IsAddCyclic G],       (∀ (i : Nat), Eq (a (instHAdd.hAdd i 1)) (OddCirculant.Step (a i))) →         (∀ (i : Nat), SetLike.instMembership.mem (a i) 0) →           (∀ (i : Nat), OddCirculant.Sym (a i)) →             (∀ (i : Nat), OddCirculant.Spans (a i)) →               (∀ (i : Nat), Ne (instHAdd.hAdd (a i) (a i)) Finset.univ) →                 (∀ (i : Nat), instLENat.le (a i).card (a 0).card) →                   And (∀ (i : Nat), instLENat.le (a 0).card (OddCirculant.K (a i)))                     (Monotone fun i => OddCirculant.H (a i))",
+      "OddCirculant.rigidity": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {a : Nat → Finset G} {n : Nat} [inst_2 : Fintype G]   [IsAddCyclic G],   OddCirculant.Kneser G →     Odd n →       (∀ (i : Nat), Eq (a (instHAdd.hAdd i n)) (a i)) →         (∀ (i : Nat), Eq (a (instHAdd.hAdd i 1)) (OddCirculant.Step (a i))) →           (∀ (i : Nat), Ne (a (instHAdd.hAdd i 2)) (a i)) →             SetLike.instMembership.mem (a 0) 0 →               OddCirculant.Sym (a 0) →                 OddCirculant.Spans (a 0) →                   (∀ (i : Nat), instLENat.le (a i).card (a 0).card) →                     ∀ (i : Nat),                       And (Eq (OddCirculant.per (instHAdd.hAdd (a i) (a i))) (Finset.instSingleton.singleton 0))                         (And (Eq (a i).card (a 0).card)                           (Eq (instHAdd.hAdd (instHAdd.hAdd (a i) (a i)).card 1) (instHAdd.hAdd (a i).card (a i).card)))",
+      "OddCirculant.full_neg": "∀ {G : Type u_1} [inst : AddCommGroup G] {A L : Finset G} {x : G},   OddCirculant.Sym A →     OddCirculant.Sym L →       OddCirculant.Full A L (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg x) → OddCirculant.Full A L x",
+      "OddCirculant.full_left": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A L : Finset G} {x y : G},   OddCirculant.Full A L x → SetLike.instMembership.mem A y → OddCirculant.Full (instHAdd.hAdd A A) L (instHAdd.hAdd x y)",
+      "OddCirculant.quasi_pairs": "∀ {G : Type u_1} [inst : AddCommGroup G] {A L : Finset G} {x y : G},   OddCirculant.Sym A →     OddCirculant.Sym L →       OddCirculant.Quasi A L →         SetLike.instMembership.mem A x →           SetLike.instMembership.mem A y →             Not (OddCirculant.Full A L x) →               Not (OddCirculant.Full A L y) → SetLike.instMembership.mem L (instHAdd.hAdd x y)",
+      "OddCirculant.spreads_period": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {L T : Finset G} [inst_2 : Fintype G],   OddCirculant.Sym L →     (∀ (x : G), SetLike.instMembership.mem T x → OddCirculant.Full T L x) →       Finset.instPartialOrder.le L (OddCirculant.per T)",
+      "OddCirculant.quasi_uniform": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A L : Finset G} [inst_2 : Fintype G],   OddCirculant.Sym A →     SetLike.instMembership.mem A 0 →       OddCirculant.Sym L →         Finset.instPartialOrder.le (instHAdd.hAdd L L) L →           (Exists fun h => And (SetLike.instMembership.mem L h) (Ne h 0)) →             OddCirculant.Quasi A L →               Eq (OddCirculant.per (instHAdd.hAdd A A)) (Finset.instSingleton.singleton 0) → OddCirculant.UniformOff A L",
+      "OddCirculant.uniform_sum": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A L : Finset G},   Finset.instPartialOrder.le (instHAdd.hAdd L L) L →     OddCirculant.UniformOff A L → OddCirculant.UniformOff (instHAdd.hAdd A A) L",
+      "OddCirculant.uniform_step": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A L : Finset G},   SetLike.instMembership.mem L 0 →     OddCirculant.Sym L →       Finset.instPartialOrder.le (instHAdd.hAdd L L) L →         OddCirculant.UniformOff A L → OddCirculant.UniformOff (OddCirculant.Step A) L",
+      "OddCirculant.uniform_covers": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A L : Finset G} [inst_2 : Fintype G],   OddCirculant.Sym A →     OddCirculant.Spans A →       Finset.instPartialOrder.le (instHAdd.hAdd L L) L →         Ne L Finset.univ → OddCirculant.UniformOff A L → Finset.instPartialOrder.le L (instHAdd.hAdd A A)",
+      "OddCirculant.exclude_quasi": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {a : Nat → Finset G} {n : Nat}   {L : Finset G},   Odd n →     (∀ (i : Nat), Eq (a (instHAdd.hAdd i n)) (a i)) →       (∀ (i : Nat), Eq (a (instHAdd.hAdd i 1)) (OddCirculant.Step (a i))) →         ∀ (i : Nat),           (∀ (j : Nat), OddCirculant.Sym (a j)) →             (∀ (j : Nat), OddCirculant.Spans (a j)) →               SetLike.instMembership.mem (a i) 0 →                 Eq (OddCirculant.per (instHAdd.hAdd (a i) (a i))) (Finset.instSingleton.singleton 0) →                   SetLike.instMembership.mem L 0 →                     OddCirculant.Sym L →                       Finset.instPartialOrder.le (instHAdd.hAdd L L) L →                         Ne L Finset.univ →                           (Exists fun h => And (SetLike.instMembership.mem L h) (Ne h 0)) →                             Not (OddCirculant.Quasi (a i) L)",
+      "OddCirculant.more_than_one_hole": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {a : Nat → Finset G} {n : Nat}   [IsAddCyclic G],   Odd n →     (∀ (i : Nat), Eq (a (instHAdd.hAdd i n)) (a i)) →       (∀ (i : Nat), Eq (a (instHAdd.hAdd i 1)) (OddCirculant.Step (a i))) →         (∀ (j : Nat), OddCirculant.Sym (a j)) →           instLENat.le 3 Finset.univ.card →             (∀ (j : Nat), Eq (instHAdd.hAdd (instHAdd.hAdd (a j) (a j)).card 1) (instHAdd.hAdd (a 0).card (a 0).card)) →               instLTNat.lt (instHAdd.hAdd (a 0).card (a 0).card) Finset.univ.card",
+      "OddCirculant.quasi_from_coset": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {A L : Finset G},   OddCirculant.Sym L →     Finset.instPartialOrder.le (instHAdd.hAdd L L) L →       ∀ {b : G},         (∀ (x : G),             SetLike.instMembership.mem A x →               Not (SetLike.instMembership.mem L (instHSub.hSub x b)) → OddCirculant.Full A L x) →           OddCirculant.Quasi A L",
+      "OddCirculant.Atoms.shift_sum": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] (S X : Finset G) (x : G),   Eq (instHAdd.hAdd (instHAdd.hAdd (Finset.instSingleton.singleton x) X) S).card (instHAdd.hAdd X S).card",
+      "OddCirculant.Atoms.translate": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {S X : Finset G},   OddCirculant.Atoms.Atom S X →     ∀ (x : G), OddCirculant.Atoms.Atom S (instHAdd.hAdd (Finset.instSingleton.singleton x) X)",
+      "OddCirculant.Atoms.choose_atom": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {S A : Finset G},   SetLike.instMembership.mem S 0 →     OddCirculant.Atoms.Admit S A → Exists fun X => And (SetLike.instMembership.mem X 0) (OddCirculant.Atoms.Atom S X)",
+      "OddCirculant.Atoms.exterior": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {S X : Finset G},   OddCirculant.Atoms.Atom S X → instLENat.le (instHAdd.hAdd X.card (instHAdd.hAdd X S).card) Finset.univ.card",
+      "OddCirculant.Atoms.overlap": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {S X Y : Finset G},   OddCirculant.Atoms.Atom S X →     OddCirculant.Atoms.Atom S Y → Eq X.card Y.card → instLENat.le 2 (Finset.instInter.inter X Y).card → Eq X Y",
+      "OddCirculant.Atoms.dichotomy": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {S X : Finset G},   OddCirculant.Atoms.Atom S X →     SetLike.instMembership.mem X 0 → Or (Eq X (OddCirculant.per X)) (OddCirculant.Atoms.Sidon X)",
+      "OddCirculant.Atoms.two_shifts": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {X Y : Finset G},   OddCirculant.Atoms.Sidon X →     instLENat.le 2 Y.card → instLENat.le (instHAdd.hAdd X.card X.card) (instHAdd.hAdd (instHAdd.hAdd Y X).card 1)",
+      "OddCirculant.Atoms.three_shifts": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] {X Y : Finset G},   OddCirculant.Atoms.Sidon X →     instLENat.le 3 Y.card →       instLENat.le (instHAdd.hAdd (instHAdd.hAdd X.card X.card) X.card) (instHAdd.hAdd (instHAdd.hAdd Y X).card 3)",
+      "OddCirculant.Atoms.disjoint_shifts": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {T : Finset G} {x y : G},   Not (SetLike.instMembership.mem (OddCirculant.per T) (instHSub.hSub x y)) →     Disjoint (instHAdd.hAdd (Finset.instSingleton.singleton x) (OddCirculant.per T))       (instHAdd.hAdd (Finset.instSingleton.singleton y) (OddCirculant.per T))",
+      "OddCirculant.Atoms.disjoint_count": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {X T : Finset G},   SetLike.instMembership.mem X 0 →     Not (Finset.instPartialOrder.le X (OddCirculant.per T)) →       instLENat.le (instHAdd.hAdd (OddCirculant.per T).card (OddCirculant.per T).card)         (instHAdd.hAdd X (OddCirculant.per T)).card",
+      "OddCirculant.Atoms.grows": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {X T : Finset G},   SetLike.instMembership.mem X 0 →     OddCirculant.Atoms.Sidon X →       Not (Finset.instPartialOrder.le X (OddCirculant.per T)) →         instLENat.le (instHAdd.hAdd X.card (OddCirculant.per T).card)           (instHAdd.hAdd (instHAdd.hAdd X (OddCirculant.per T)).card 1)",
+      "OddCirculant.Atoms.atom_pair": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {X A : Finset G},   SetLike.instMembership.mem X 0 →     OddCirculant.Atoms.Sidon X →       OddCirculant.Spans X →         OddCirculant.Atoms.Admit X A →           instLENat.le (instHAdd.hAdd (instHAdd.hAdd A X).card 1) (instHAdd.hAdd A.card X.card) → instLENat.le X.card 2",
+      "OddCirculant.Atoms.dense_pair": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {T A : Finset G} {a b : G},   SetLike.instMembership.mem A a →     SetLike.instMembership.mem A b →       instLENat.le (instHAdd.hAdd (instHAdd.hAdd A (OddCirculant.per T)).card 1)           (instHAdd.hAdd A.card (OddCirculant.per T).card) →         Not (SetLike.instMembership.mem (OddCirculant.per T) (instHSub.hSub a b)) →           instLTNat.lt (OddCirculant.per T).card             (instHAdd.hAdd               (Finset.instInter.inter A (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per T))).card               (Finset.instInter.inter A (instHAdd.hAdd (Finset.instSingleton.singleton b) (OddCirculant.per T))).card)",
+      "OddCirculant.Atoms.sparse_pair": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {T A : Finset G} {z a b : G},   OddCirculant.Sym A →     SetLike.instMembership.mem (OddCirculant.per T) (instHSub.hSub z (instHSub.hSub a b)) →       Not (SetLike.instMembership.mem (instHAdd.hAdd A A) z) →         instLENat.le           (instHAdd.hAdd             (Finset.instInter.inter A (instHAdd.hAdd (Finset.instSingleton.singleton a) (OddCirculant.per T))).card             (Finset.instInter.inter A (instHAdd.hAdd (Finset.instSingleton.singleton b) (OddCirculant.per T))).card)           (OddCirculant.per T).card",
+      "OddCirculant.Atoms.group_case": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {T A : Finset G},   SetLike.instMembership.mem A 0 →     OddCirculant.Sym A →       OddCirculant.Spans A →         Eq (OddCirculant.per (instHAdd.hAdd A A)) (Finset.instSingleton.singleton 0) →           OddCirculant.Atoms.Admit A (OddCirculant.per T) →             instLENat.le (instHAdd.hAdd (instHAdd.hAdd A (OddCirculant.per T)).card 1)                 (instHAdd.hAdd A.card (OddCirculant.per T).card) →               False",
+      "OddCirculant.Atoms.closed_per": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {L : Finset G},   SetLike.instMembership.mem L 0 → Finset.instPartialOrder.le (instHAdd.hAdd L L) L → Eq L (OddCirculant.per L)",
+      "OddCirculant.Atoms.hull": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {X : Finset G},   Not (OddCirculant.Spans X) →     SetLike.instMembership.mem X 0 →       Exists fun L =>         And (Finset.instPartialOrder.le X L)           (And (Finset.instPartialOrder.le (instHAdd.hAdd L L) L)             (And (OddCirculant.Sym L)               (And (Ne L Finset.univ)                 (∀ (U : Finset G),                   Finset.instPartialOrder.le X U →                     Finset.instPartialOrder.le (instHAdd.hAdd U U) U → Finset.instPartialOrder.le L U))))",
+      "OddCirculant.Atoms.within_coset": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {X A L : Finset G} {a t : G},   OddCirculant.Kneser G →     SetLike.instMembership.mem X 0 →       OddCirculant.Atoms.Sidon X →         instLENat.le (instHAdd.hAdd (instHAdd.hAdd A X).card 1) (instHAdd.hAdd A.card X.card) →           Finset.instPartialOrder.le X L →             Finset.instPartialOrder.le (instHAdd.hAdd L L) L →               (∀ (U : Finset G),                   Finset.instPartialOrder.le X U →                     Finset.instPartialOrder.le (instHAdd.hAdd U U) U → Finset.instPartialOrder.le L U) →                 SetLike.instMembership.mem A a →                   SetLike.instMembership.mem L t →                     Not (SetLike.instMembership.mem (instHAdd.hAdd A X) (instHAdd.hAdd a t)) →                       ∀ (v : G),                         SetLike.instMembership.mem (Finset.instSDiff.sdiff (instHAdd.hAdd A X) A) v →                           SetLike.instMembership.mem L (instHSub.hSub v a)",
+      "OddCirculant.Atoms.off_coset": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [Fintype G] {X A L : Finset G} {a : G},   Finset.instPartialOrder.le X L →     Finset.instPartialOrder.le (instHAdd.hAdd L L) L →       OddCirculant.Sym L →         (∀ (U : Finset G),             Finset.instPartialOrder.le X U →               Finset.instPartialOrder.le (instHAdd.hAdd U U) U → Finset.instPartialOrder.le L U) →           (∀ (v : G),               SetLike.instMembership.mem (Finset.instSDiff.sdiff (instHAdd.hAdd A X) A) v →                 SetLike.instMembership.mem L (instHSub.hSub v a)) →             OddCirculant.Quasi A L",
+      "OddCirculant.Atoms.proper_atom": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {X A : Finset G},   OddCirculant.Kneser G →     SetLike.instMembership.mem X 0 →       OddCirculant.Atoms.Atom A X →         OddCirculant.Atoms.Sidon X →           Ne X (OddCirculant.per X) →             Not (OddCirculant.Spans X) →               instLENat.le (instHAdd.hAdd (instHAdd.hAdd A X).card 1) (instHAdd.hAdd A.card X.card) →                 Exists fun L =>                   And (SetLike.instMembership.mem L 0)                     (And (OddCirculant.Sym L)                       (And (Finset.instPartialOrder.le (instHAdd.hAdd L L) L)                         (And (Ne L Finset.univ)                           (And (Exists fun h => And (SetLike.instMembership.mem L h) (Ne h 0))                             (OddCirculant.Quasi A L)))))",
+      "OddCirculant.Atoms.first_exit": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {A : Finset G} {t : G},   OddCirculant.Spans (Finset.instInsert.insert 0 (Finset.instSingleton.singleton t)) →     Ne A Finset.univ →       ∀ (u : G),         SetLike.instMembership.mem A u →           Exists fun j =>             And (instLTNat.lt j A.card)               (And (SetLike.instMembership.mem A (instHAdd.hAdd u (instHSMul.hSMul j t)))                 (Not (SetLike.instMembership.mem A (instHAdd.hAdd (instHAdd.hAdd u (instHSMul.hSMul j t)) t))))",
+      "OddCirculant.Atoms.interval_of_exit": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {A : Finset G} {t : G},   SetLike.instMembership.mem A 0 →     Ne A Finset.univ →       OddCirculant.Spans (Finset.instInsert.insert 0 (Finset.instSingleton.singleton t)) →         instLENat.le (instHAdd.hAdd A (Finset.instInsert.insert 0 (Finset.instSingleton.singleton t))).card             (instHAdd.hAdd A.card 1) →           OddCirculant.Progression A",
+      "OddCirculant.Atoms.pair_progression": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {X A : Finset G},   SetLike.instMembership.mem X 0 →     OddCirculant.Spans X →       Eq X.card 2 →         SetLike.instMembership.mem A 0 →           Ne A Finset.univ →             instLENat.le (instHAdd.hAdd (instHAdd.hAdd A X).card 1) (instHAdd.hAdd A.card X.card) →               OddCirculant.Progression A",
+      "OddCirculant.Atoms.structure_of_self": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {A : Finset G},   OddCirculant.Kneser G →     SetLike.instMembership.mem A 0 →       OddCirculant.Sym A →         OddCirculant.Spans A →           instLENat.le 2 A.card →             instLTNat.lt (instHAdd.hAdd A.card A.card) Finset.univ.card →               Eq (instHAdd.hAdd (instHAdd.hAdd A A).card 1) (instHAdd.hAdd A.card A.card) →                 Eq (OddCirculant.per (instHAdd.hAdd A A)) (Finset.instSingleton.singleton 0) →                   Or (OddCirculant.Progression A)                     (Exists fun L =>                       And (SetLike.instMembership.mem L 0)                         (And (OddCirculant.Sym L)                           (And (Finset.instPartialOrder.le (instHAdd.hAdd L L) L)                             (And (Ne L Finset.univ)                               (And (Exists fun h => And (SetLike.instMembership.mem L h) (Ne h 0))                                 (OddCirculant.Quasi A L))))))",
+      "OddCirculant.all_progressions": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {a : Nat → Finset G} {n : Nat}   [IsAddCyclic G],   OddCirculant.Kneser G →     Odd n →       instLENat.le 3 Finset.univ.card →         (∀ (i : Nat), Eq (a (instHAdd.hAdd i n)) (a i)) →           (∀ (i : Nat), Eq (a (instHAdd.hAdd i 1)) (OddCirculant.Step (a i))) →             (∀ (i : Nat), Ne (a (instHAdd.hAdd i 2)) (a i)) →               SetLike.instMembership.mem (a 0) 0 →                 OddCirculant.Sym (a 0) →                   OddCirculant.Spans (a 0) →                     (∀ (i : Nat), instLENat.le (a i).card (a 0).card) →                       ∀ (i : Nat),                         And (OddCirculant.Progression (a i))                           (instLTNat.lt (instHAdd.hAdd (a i).card (a i).card) Finset.univ.card)",
+      "OddCirculant.intervals": "∀ {G : Type u_1} [inst : AddCommGroup G] [inst_1 : DecidableEq G] [inst_2 : Fintype G] {a : Nat → Finset G} {n : Nat}   [IsAddCyclic G],   OddCirculant.Kneser G →     Odd n →       instLENat.le 3 Finset.univ.card →         (∀ (i : Nat), Eq (a (instHAdd.hAdd i n)) (a i)) →           (∀ (i : Nat), Eq (a (instHAdd.hAdd i 1)) (OddCirculant.Step (a i))) →             (∀ (i : Nat), Ne (a (instHAdd.hAdd i 2)) (a i)) →               SetLike.instMembership.mem (a 0) 0 →                 OddCirculant.Sym (a 0) →                   OddCirculant.Spans (a 0) →                     ∀ (i : Nat),                       And (OddCirculant.Progression (a i))                         (And (instLTNat.lt (instHAdd.hAdd (a i).card (a i).card) Finset.univ.card)                           (And (Eq (a i).card (a 0).card)                             (And (SetLike.instMembership.mem (a i) 0)                               (And (OddCirculant.Sym (a i)) (OddCirculant.Spans (a i))))))",
+      "OddCirculant.small_multiple": "∀ {x P : Int}, Int.instDvd.dvd P x → Int.instLTInt.lt (Int.instNegInt.neg P) x → Int.instLTInt.lt x P → Eq x 0",
+      "OddCirculant.unit_of_spans": "∀ {p : Nat} [inst : NeZero p] {A : Finset (ZMod p)} {d : ZMod p},   OddCirculant.Spans A →     (∀ (x : ZMod p), SetLike.instMembership.mem A x → Exists fun k => Eq (instHMul.hMul k d) x) → IsUnit d",
+      "OddCirculant.centered": "∀ {p : Nat} [inst : NeZero p] {A : Finset (ZMod p)},   OddCirculant.Progression A →     instLTNat.lt (instHAdd.hAdd A.card A.card) p →       SetLike.instMembership.mem A 0 →         OddCirculant.Sym A →           OddCirculant.Spans A →             Exists fun u =>               Exists fun d =>                 And (instLENat.le 1 u)                   (And (Eq A.card (instHAdd.hAdd (instHMul.hMul 2 u) 1)) (And (IsUnit d) (OddCirculant.Center A u d)))",
+      "OddCirculant.connected_spans": "∀ {p : Nat} {S : Finset (ZMod p)} [inst : NeZero p],   Not (SetLike.instMembership.mem S 0) →     OddCirculant.Sym S →       (SimpleGraph.circulantGraph (Finset.instSetLike.coe S)).Connected →         OddCirculant.Spans (Finset.instInsert.insert 0 S)",
+      "OddCirculant.closed_inj": "∀ {p : Nat} {S T : Finset (ZMod p)},   Not (SetLike.instMembership.mem S 0) →     Not (SetLike.instMembership.mem T 0) → Eq (Finset.instInsert.insert 0 S) (Finset.instInsert.insert 0 T) → Eq S T",
+      "OddCirculant.turn": "∀ {p : Nat} (S : Finset (ZMod p)),   Eq (Finset.instInsert.insert 0 (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S))     (OddCirculant.Step (Finset.instInsert.insert 0 S))",
+      "OddCirculant.initial_intervals": "∀ {p : Nat} {S : Finset (ZMod p)} [inst : NeZero p],   OddCirculant.Kneser (ZMod p) →     instLENat.le 3 p →       Not (SetLike.instMembership.mem S 0) →         OddCirculant.Sym S →           (SimpleGraph.circulantGraph (Finset.instSetLike.coe S)).Connected →             ∀ {k : Nat},               Eq (Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S) k →                 Odd k →                   instLENat.le 3 k →                     Exists fun u =>                       Exists fun d =>                         Exists fun e =>                           And (instLENat.le 1 u)                             (And (instLENat.le (instHAdd.hAdd (instHMul.hMul 4 u) 3) p)                               (And (IsUnit d)                                 (And (IsUnit e)                                   (And (OddCirculant.Center (Finset.instInsert.insert 0 S) u d)                                     (OddCirculant.Center                                       (Finset.instInsert.insert 0                                         (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S))                                       u e)))))",
+      "OddCirculant.center_as_image": "∀ {p u : Nat} {d : ZMod p} {A : Finset (ZMod p)},   OddCirculant.Center A u d →     Eq A (Finset.image (fun j => instHMul.hMul j.cast d) (Finset.Icc (Int.instNegInt.neg u.cast) u.cast))",
+      "OddCirculant.nonzero_mul": "∀ {p : Nat} {e : ZMod p},   IsUnit e → ∀ {m : Int}, Int.instLTInt.lt 0 m → Int.instLTInt.lt m p.cast → Ne (instHMul.hMul m.cast e) 0",
+      "OddCirculant.restrict_radius": "∀ {p u : Nat} [NeZero p] {d e : ZMod p} {S : Finset (ZMod p)},   instLENat.le 1 u →     instLENat.le (instHAdd.hAdd (instHMul.hMul 4 u) 3) p →       IsUnit d →         IsUnit e →           OddCirculant.Center (Finset.instInsert.insert 0 S) u d →             OddCirculant.Center (Finset.instInsert.insert 0 (OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet S)) u                 e →               Or (And (Eq u 1) (Odd p)) (And (Eq u 2) (Eq p 11))",
+      "OddCirculant.classification": "∀ {p : Nat} [NeZero p],   instLENat.le 3 p →     ∀ (S : Finset (ZMod p)),       Not (SetLike.instMembership.mem S 0) →         OddCirculant.Sym S →           (SimpleGraph.circulantGraph (Finset.instSetLike.coe S)).Connected →             ∀ (k : Nat),               Iff                 (And                   (Eq                     (Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph                       (SimpleGraph.circulantGraph (Finset.instSetLike.coe S)))                     k)                   (And (Odd k) (instLENat.le 3 k)))                 (Or                   (And                     (Exists fun d =>                       And (IsUnit d)                         (Eq S                           (Finset.instInsert.insert d                             (Finset.instSingleton.singleton                               (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg d)))))                     (And (Odd p)                       (And (IsLeast (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet p) k)                         (And (Odd k) (instLENat.le 3 k)))))                   (And (Eq p 11)                     (And                       (Exists fun d =>                         And (IsUnit d)                           (Eq S                             (Finset.instInsert.insert d                               (Finset.instInsert.insert (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg d)                                 (Finset.instInsert.insert (instHMul.hMul 2 d)                                   (Finset.instSingleton.singleton                                     (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg (instHMul.hMul 2 d))))))))                       (Eq k 5))))"
+    },
+    "verify_axiom_queries_count": 200,
+    "trusted_definition_surface": [
+      "OddCirculant.Atoms.Admit (OddCirculant.Proof)",
+      "OddCirculant.Atoms.Atom (OddCirculant.Proof)",
+      "OddCirculant.Atoms.Sidon (OddCirculant.Proof)",
+      "OddCirculant.Center (OddCirculant.Proof)",
+      "OddCirculant.Full (OddCirculant.Proof)",
+      "OddCirculant.H (OddCirculant.Proof)",
+      "OddCirculant.K (OddCirculant.Proof)",
+      "OddCirculant.Kneser (OddCirculant.Proof)",
+      "OddCirculant.KneserProof.Bound (OddCirculant.Proof)",
+      "OddCirculant.KneserProof.Minimal (OddCirculant.Proof)",
+      "OddCirculant.KneserProof.Smaller (OddCirculant.Proof)",
+      "OddCirculant.Progression (OddCirculant.Proof)",
+      "OddCirculant.Quasi (OddCirculant.Proof)",
+      "OddCirculant.Spans (OddCirculant.Proof)",
+      "OddCirculant.Step (OddCirculant.Proof)",
+      "OddCirculant.Sym (OddCirculant.Defs)",
+      "OddCirculant.UniformOff (OddCirculant.Proof)",
+      "OddCirculant.per (OddCirculant.Proof)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.PrimeOrbit.Far (OddCirculant.Proof)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.closedSumset (OddCirculant.Proof)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph (OddCirculant.Defs)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph._proof_1 (OddCirculant.Defs)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet (OddCirculant.Defs)",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.twoStepSet (OddCirculant.Proof)"
+    ],
+    "custom_definition_count": 24,
+    "spec_comparator_checked": 4,
+    "spec_comparator_theorems_checked": 1,
+    "spec_comparator_definitions_checked": 3,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "OddCirculant.classification": "∀ {p : ℕ} [NeZero p], 3 ≤ p → ∀ (S : Finset (ZMod p)), 0 ∉ S → OddCirculant.Sym S → (SimpleGraph.circulantGraph ↑S).Connected → ∀ (k : ℕ), Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph (SimpleGraph.circulantGraph ↑S) = k ∧ Odd k ∧ 3 ≤ k ↔ (∃ (d : ZMod p), IsUnit d ∧ S = {d, -d}) ∧ Odd p ∧ IsLeast (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet p) k ∧ Odd k ∧ 3 ≤ k ∨ p = 11 ∧ (∃ (d : ZMod p), IsUnit d ∧ S = {d, -d, 2 * d, -(2 * d)}) ∧ k = 5"
+    },
+    "statement_sha256": {
+      "OddCirculant.classification": "530ba44afb9a7f6f03bee5f89bf74ae658cf4c6c09e2da8e17c1cae93171d78f"
+    },
+    "binders": {
+      "OddCirculant.classification": 8
+    },
+    "witness_coverage": {
+      "OddCirculant.classification": "required"
+    },
+    "nonvacuity": {
+      "OddCirculant.classification": "∃ (p : ℕ) (_ : NeZero p) (_ : 3 ≤ p) (S : Finset (ZMod p)) (_ : 0 ∉ S) (_ : OddCirculant.Sym S) (_ : (SimpleGraph.circulantGraph ↑S).Connected) (k : ℕ), True"
+    },
+    "witnesses": {
+      "OddCirculant.classification": [
+        "OddCirculant.Sanity.classification_nonvacuous"
+      ]
+    },
+    "surface": [
+      "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph",
+      "OddCirculant.Sym"
+    ],
+    "domain_model_surface": [
+      "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet",
+      "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph",
+      "OddCirculant.Sym"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "shadows_library_name",
+        "declaration": "OddCirculant.Sym",
+        "details": [
+          "Sym"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph"
+        ],
+        "name": "OddCirculant.Sanity.sanity_metamourGraph_irrefl",
+        "statement": "¬(OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph (SimpleGraph.circulantGraph ↑{1, -1})).Adj 0 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddCirculant.Sym"
+        ],
+        "name": "OddCirculant.Sanity.classification_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : NeZero p) (_ : 3 ≤ p) (S : Finset (ZMod p)) (_ : 0 ∉ S) (_ : OddCirculant.Sym S) (_ : (SimpleGraph.circulantGraph ↑S).Connected) (x : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddCirculant.Sym"
+        ],
+        "name": "OddCirculant.Sanity.sanity_sym_neg",
+        "statement": "¬OddCirculant.Sym {1}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet"
+        ],
+        "name": "OddCirculant.Sanity.sanity_isLeast_signedDoublingSet_7",
+        "statement": "IsLeast (OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet 7) 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet"
+        ],
+        "name": "OddCirculant.Sanity.sanity_signedDoublingSet_neg_zero",
+        "statement": "0 ∉ OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet 7"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet"
+        ],
+        "name": "OddCirculant.Sanity.sanity_signedDoublingSet_neg_two",
+        "statement": "2 ∉ OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet 7"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph"
+        ],
+        "name": "OddCirculant.Sanity.sanity_metamourGraph_pos",
+        "statement": "(OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph (SimpleGraph.circulantGraph ↑{1, -1})).Adj 0 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet"
+        ],
+        "name": "OddCirculant.Sanity.sanity_signedDoublingSet_pos_5",
+        "statement": "2 ∈ OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddCirculant.Sym",
+          "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph"
+        ],
+        "name": "OddCirculant.Sanity.sanity_classification_square11",
+        "statement": "∃ (p : ℕ) (_ : NeZero p) (S : Finset (ZMod p)) (k : ℕ), 3 ≤ p ∧ 0 ∉ S ∧ OddCirculant.Sym S ∧ (SimpleGraph.circulantGraph ↑S).Connected ∧ Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph (SimpleGraph.circulantGraph ↑S) = k ∧ Odd k ∧ 3 ≤ k"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddCirculant.Sym",
+          "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph"
+        ],
+        "name": "OddCirculant.Sanity.sanity_classification_cycle7",
+        "statement": "∃ (p : ℕ) (_ : NeZero p) (S : Finset (ZMod p)) (k : ℕ), 3 ≤ p ∧ 0 ∉ S ∧ OddCirculant.Sym S ∧ (SimpleGraph.circulantGraph ↑S).Connected ∧ Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph (SimpleGraph.circulantGraph ↑S) = k ∧ Odd k ∧ 3 ≤ k"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet"
+        ],
+        "name": "OddCirculant.Sanity.sanity_signedDoublingSet_neg_one",
+        "statement": "1 ∉ OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet 7"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet"
+        ],
+        "name": "OddCirculant.Sanity.sanity_signedDoublingSet_pos_7",
+        "statement": "3 ∈ OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet 7"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph"
+        ],
+        "name": "OddCirculant.Sanity.sanity_metamourGraph_neg",
+        "statement": "¬(OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph (SimpleGraph.circulantGraph ↑{1, -1})).Adj 0 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet"
+        ],
+        "name": "OddCirculant.Sanity.sanity_signedDoublingSet_empty_two",
+        "statement": "∀ (j : ℕ), j ∉ OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddCirculant.Sym"
+        ],
+        "name": "OddCirculant.Sanity.sanity_sym_pos",
+        "statement": "OddCirculant.Sym {1, -1}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "OddCirculant.Sym",
+          "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph"
+        ],
+        "name": "OddCirculant.Sanity.sanity_classification_even6_neg",
+        "statement": "∃ (p : ℕ) (_ : NeZero p) (S : Finset (ZMod p)) (k : ℕ), 3 ≤ p ∧ 0 ∉ S ∧ OddCirculant.Sym S ∧ (SimpleGraph.circulantGraph ↑S).Connected ∧ ¬(Function.minimalPeriod OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph (SimpleGraph.circulantGraph ↑S) = k ∧ Odd k ∧ 3 ≤ k)"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "OddCirculant.Sanity.sanity_classification_cycle7",
+        "OddCirculant.Sanity.sanity_classification_even6_neg",
+        "OddCirculant.Sanity.sanity_classification_square11",
+        "OddCirculant.Sanity.sanity_isLeast_signedDoublingSet_7",
+        "OddCirculant.Sanity.sanity_metamourGraph_pos",
+        "OddCirculant.Sanity.sanity_signedDoublingSet_pos_5",
+        "OddCirculant.Sanity.sanity_signedDoublingSet_pos_7",
+        "OddCirculant.Sanity.sanity_sym_pos"
+      ],
+      "negative": [
+        "OddCirculant.Sanity.sanity_metamourGraph_irrefl",
+        "OddCirculant.Sanity.sanity_metamourGraph_neg",
+        "OddCirculant.Sanity.sanity_signedDoublingSet_empty_two",
+        "OddCirculant.Sanity.sanity_signedDoublingSet_neg_one",
+        "OddCirculant.Sanity.sanity_signedDoublingSet_neg_two",
+        "OddCirculant.Sanity.sanity_signedDoublingSet_neg_zero",
+        "OddCirculant.Sanity.sanity_sym_neg"
+      ]
+    }
+  }
+}

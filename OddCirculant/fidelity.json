@@ -1,0 +1,73 @@
+{
+  "schema_version": 2,
+  "target": "OddCirculant",
+  "spec_module": "Challenge",
+  "spec_sha256": "15e12bc40928e079b58f826e5a4d34c724fd5165a07e8364769efb7c414de136",
+  "sources_sha256": "34dd8abff23fc54d1ba59669a5eec9952e2aa82c4ac29a558f955f535c934c96",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "pure-math",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "scope": {
+    "claims_total": 1,
+    "claims_exact_in_lean": 1,
+    "summary": "1 of 1 compared claim (OddCirculant.classification; 1/1 main, 1/1 abstract) matches the informal claim ledger exactly on ZMod p for every integer p >= 3 (prime and composite), using propositional equality on the fixed labelled vertex set ZMod p. All 3 project-local specification definitions (OddCirculant.Sym, OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph, and OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet) model their canonical mathematical objects without unstated restrictions. The single flagged identifier collision (OddCirculant.Sym shadowing _root_.Sym) is harmless. Hypothesis satisfiability is witnessed by OddCirculant.Sanity.classification_nonvacuous alongside 15 concrete calibration checks (16 total in OddCirculant/Sanity.lean). Internal supporting theorems OddCirculant.kneser and OddCirculant.Atoms.structure_of_self live in OddCirculant/Proof.lean and are among the 200 declarations queried in OddCirculant/Verify.lean, while OddCirculant.classification is the sole compared theorem. Even periods, fixed points (k = 1), disconnected circulants, non-circulant graphs, and general finiteness theorems for arbitrary graphs lie outside scope."
+  },
+  "claims": [
+    {
+      "claim_id": "C01",
+      "is_main": true,
+      "role": "main",
+      "informal_statement": "Fix an integer n ≥ 3 and a set S of nonzero residues modulo n. Suppose\nS = −S and the undirected circulant with connection set S is connected.\nReplace the graph at each step by the graph on the same vertices whose\nedges join pairs at distance exactly two in the preceding graph.\n\nFor every odd integer k ≥ 3, the least positive period equals k if and\nonly if one of the following holds.\n\n* n is odd and S = {d, −d} for a unit d modulo n. The least positive j\n  with 2^j congruent to 1 or −1 modulo n is k.\n* n = 11, k = 5 and S = {d, −d, 2d, −2d} for a unit d modulo 11.",
+      "lean_theorem": "OddCirculant.classification",
+      "lean_statement_sha256": "530ba44afb9a7f6f03bee5f89bf74ae658cf4c6c09e2da8e17c1cae93171d78f",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "required",
+      "nonvacuous_witness": "OddCirculant.Sanity.classification_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "OddCirculant.Sym",
+      "kind": "shadows_library_name",
+      "status": "safe",
+      "blocking": false,
+      "justification": "Safe namespace-hygiene flag with zero semantic or elaboration ambiguity. Mathlib defines top-level _root_.Sym : Type u -> Nat -> Type u (the symmetric power type of unordered n-tuples), whereas OddCirculant.Sym has type {G : Type u_1} -> [AddCommGroup G] -> Finset G -> Prop (closure of a finite subset under additive negation). In both the elaborated kernel expression for OddCirculant.classification and the kernel packet, the reference resolves unambiguously to OddCirculant.Sym, and Challenge.lean defines and invokes OddCirculant.Sym inside namespace OddCirculant without referencing _root_.Sym. Their signatures are type-incompatible, preventing silent substitution."
+    }
+  ],
+  "domain_model_checks": [
+    {
+      "decl": "OddCirculant.Sym",
+      "discipline": "pure-math",
+      "canonical_reference": "Negation-symmetry condition S = -S on a subset of nonzero residues modulo n (the informal claim ledger).",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Defined as fun {G : Type u_1} [AddCommGroup G] (A : Finset G) => forall x in A, -x in A. Because negation is an involution in an additive commutative group, forward closure implies x in A iff -x in A, matching S = -S identically (including self-inverse elements such as 2 in ZMod 4). On the target domain ZMod p with p >= 3, every subset is finite and addition is commutative, so Finset G and [AddCommGroup G] introduce no restriction beyond the stated theorem. The predicate does not forbid 0 in A; exclusion of 0 is stated explicitly as 0 not in S in OddCirculant.classification."
+    },
+    {
+      "decl": "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph",
+      "discipline": "pure-math",
+      "canonical_reference": "Exact-distance-2 (metamour) graph operator on the same vertex set, joining pairs at distance exactly two in the preceding graph (the informal claim ledger).",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Defined as fun {V : Type u_1} (G : SimpleGraph V) => SimpleGraph.fromRel fun x y => G.edist x y = 2. Preserves the exact vertex type V and uses extended graph distance edist : ENat, so unreachable vertex pairs evaluate to top != 2 and are never joined (avoiding the truncated-zero pitfall of SimpleGraph.dist on disconnected graphs). Self-loops are excluded both by edist x x = 0 != 2 and by SimpleGraph.fromRel; symmetry already holds for edist; and adjacent pairs (edist = 1) are dropped rather than kept. Matches the canonical exact-distance-2 graph operator without restriction."
+    },
+    {
+      "decl": "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet",
+      "discipline": "pure-math",
+      "canonical_reference": "Set of positive integers j with 2^j congruent to 1 or -1 modulo n, whose least element gives the exponent k in the cycle branch (the informal claim ledger).",
+      "fidelity": "exact",
+      "restrictions": [],
+      "stated_in": [],
+      "restriction_excerpts": [],
+      "notes": "Defined as fun (n : Nat) => {j : Nat | 0 < j and (2 ^ j = 1 [ZMOD (n : Int)] or 2 ^ j = -1 [ZMOD (n : Int)])}. The strict inequality 0 < j excludes j = 0, and parentheses bind the disjunction inside the conjunction. The sole cast is Nat.cast : Nat -> Int on the modulus n; 2 ^ j, 1, and -1 are evaluated in Int under Int.ModEq, so -1 is genuine integer negation with no truncating natural-number subtraction. Edge cases behave cleanly: empty at n = 0 (2^j >= 2 for j >= 1) and at every even n >= 2 (including n = 2 and n = 4, since 2^j +- 1 is odd); {1, 2, 3, ...} at n = 1 and n = 3 (least element 1); {2, 4, 6, ...} at n = 5 (least element 2); {3, 6, 9, ...} at n = 7 (2^3 = 1 mod 7) and n = 9 (2^3 = -1 mod 9)."
+    }
+  ],
+  "shipped_source_files": 5
+}
