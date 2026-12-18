@@ -19,3 +19,4 @@ abstract: >-
   Challenge.lean, zero native_decide, and standard axioms {propext,
   Classical.choice, Quot.sound} only. Generated and checked by AI systems. No
   human mathematician has yet refereed the proof.
+repository-code: "https://github.com/mathdiscoveries/odd-metamour-periods-of-circulant-graphs-cycles"
