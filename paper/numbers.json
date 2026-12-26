@@ -1,0 +1,178 @@
+{
+  "checks": [
+    {
+      "detail": "got '3 3 5'",
+      "name": "witness_box_output",
+      "ok": true
+    },
+    {
+      "detail": "219 connected circulants, 16 odd-period hits",
+      "name": "bfs_exact_match",
+      "ok": true
+    },
+    {
+      "detail": "32439 connected circulants, 45 hits",
+      "name": "exhaustive_classification_exact",
+      "ok": true
+    },
+    {
+      "detail": "5-step orbit exact",
+      "name": "sq11_explicit_orbit",
+      "ok": true
+    },
+    {
+      "detail": "D(S) = 4*S mod 11 along orbit",
+      "name": "sq11_dilation_by_four",
+      "ok": true
+    },
+    {
+      "detail": "2C7=3, 3C7=3, Ci7=0, C5=2",
+      "name": "boundary_cases",
+      "ok": true
+    }
+  ],
+  "input_params": [
+    {
+      "key": "n_bfs_max",
+      "note": "input_param: upper bound of independent BFS graph check",
+      "raw": "13"
+    },
+    {
+      "key": "n_exhaust_max",
+      "note": "input_param: upper bound of exhaustive circulant search",
+      "raw": "27"
+    }
+  ],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "odd_hits_table": "7 & prime & 3 & 7 & 3 & $3$ unit-dilate cycles \\\\\n9 & composite & 3 & 14 & 3 & $3$ unit-dilate cycles \\\\\n11 & prime & 5 & 31 & 10 & $5$ cycles + $5$ dilates of $C_{11}^2$ \\\\\n19 & prime & 9 & 511 & 9 & $9$ unit-dilate cycles \\\\\n23 & prime & 11 & 2{,}047 & 11 & $11$ unit-dilate cycles \\\\\n27 & composite & 9 & 8{,}176 & 9 & $9$ unit-dilate cycles \\\\"
+  },
+  "values": {
+    "bfs_connected_total": {
+      "auxiliary": false,
+      "key": "bfs_connected_total",
+      "note": "connected circulants verified by direct BFS for 3 <= n <= 13",
+      "ratio": null,
+      "raw": "219",
+      "tex": "219",
+      "word": "two hundred nineteen"
+    },
+    "bfs_odd_hits": {
+      "auxiliary": false,
+      "key": "bfs_odd_hits",
+      "note": "odd-period >= 3 connected circulants found by BFS for n <= 13",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "composite_odd_hits": {
+      "auxiliary": false,
+      "key": "composite_odd_hits",
+      "note": "composite-order odd-period hits for n <= 27 (n=9 and n=27)",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "connected_circulants_total": {
+      "auxiliary": false,
+      "key": "connected_circulants_total",
+      "note": "all connected symmetric circulants for 3 <= n <= 27",
+      "ratio": null,
+      "raw": "32439",
+      "tex": "32{,}439",
+      "word": "thirty-two thousand four hundred thirty-nine"
+    },
+    "main_claims": {
+      "auxiliary": false,
+      "key": "main_claims",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "main_lean": {
+      "auxiliary": false,
+      "key": "main_lean",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "mu_21": {
+      "auxiliary": false,
+      "key": "mu_21",
+      "note": "signed doubling order mu(21)",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "n_bfs_max": {
+      "auxiliary": false,
+      "key": "n_bfs_max",
+      "note": "input_param: upper bound of independent BFS graph check",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "n_exhaust_max": {
+      "auxiliary": false,
+      "key": "n_exhaust_max",
+      "note": "input_param: upper bound of exhaustive circulant search",
+      "ratio": null,
+      "raw": "27",
+      "tex": "27",
+      "word": "twenty-seven"
+    },
+    "nonempty_symmetric_total": {
+      "auxiliary": false,
+      "key": "nonempty_symmetric_total",
+      "note": "all nonempty symmetric connection sets for 3 <= n <= 27",
+      "ratio": null,
+      "raw": "32737",
+      "tex": "32{,}737",
+      "word": "thirty-two thousand seven hundred thirty-seven"
+    },
+    "odd_cycle_hits": {
+      "auxiliary": false,
+      "key": "odd_cycle_hits",
+      "note": "unit-dilate odd cycles among odd-period hits, n <= 27",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "odd_period_hits_total": {
+      "auxiliary": false,
+      "key": "odd_period_hits_total",
+      "note": "connected circulants with odd minimal period >= 3, n <= 27",
+      "ratio": null,
+      "raw": "45",
+      "tex": "45",
+      "word": "forty-five"
+    },
+    "period_2c7": {
+      "auxiliary": false,
+      "key": "period_2c7",
+      "note": "minimal period of disconnected 2 C_7 on Z/14Z",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "sq11_hits": {
+      "auxiliary": false,
+      "key": "sq11_hits",
+      "note": "unit-dilate squared 11-cycles among odd-period hits",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    }
+  }
+}

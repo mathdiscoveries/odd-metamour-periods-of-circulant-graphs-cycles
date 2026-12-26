@@ -1,0 +1,455 @@
+{
+  "schema_version": 2,
+  "paper_title": "Odd Metamour Periods of Connected Labelled Circulant Graphs",
+  "human_referee_status": "pending",
+  "lean": {
+    "enabled": true,
+    "leandir": "lean",
+    "target": "OddCirculant",
+    "root_module": "OddCirculant.Verify",
+    "verify_file": "OddCirculant/Verify.lean",
+    "axioms_out": "OddCirculant/axioms.out",
+    "receipt_json": "OddCirculant/receipt.json",
+    "allow_native_decide": false,
+    "allow_partial_in_helpers": false,
+    "require_full_verify_coverage": false,
+    "closure_hashes": {
+      "OddCirculant.lean": "6b92f87b417a62c4ae62e4b094a2670f62db8fdd4835ae389e780c603bf394d6",
+      "OddCirculant/Defs.lean": "64c83334d5c2ba96dea3fa053d0a350f5975773b60e9c0bce1504c1c2988436f",
+      "OddCirculant/Proof.lean": "63831d6163e44505caed85cb6dbcb501dcc86ab7239bf37e60c3c26e71b1a461",
+      "OddCirculant/Verify.lean": "49fcd051d247f5606f2ee081efe63c8d2e40658466edf23c831bc8c6a7c38662"
+    },
+    "config_hashes": {
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "lake-manifest.json": "5452fa736005d5bbd2298380e18d83a8bfb053635278fc93da726e011b79f3ea",
+      "lakefile_stanzas": "e40bd3c3e61766161cefc3897b45fb5345dc2cbdda8879ac898467274d29a6c0"
+    },
+    "snapshot_json": "trust-snapshot.json",
+    "closure_code_signatures": {
+      "OddCirculant.lean": {
+        "code_sha256": "492067d38dbc7644d41c4adc0db56f8492f58162c1fbe0c570a0dd71a115eca3",
+        "code_lines": 3,
+        "doc_slots": [],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "OddCirculant/Defs.lean": {
+        "code_sha256": "a4bb69b1bab2b183c847f936b52705b4ec3bb50e090cf752a1755299b14a1f95",
+        "code_lines": 20,
+        "doc_slots": [
+          [
+            9,
+            false,
+            "mod_doc"
+          ],
+          [
+            11,
+            false,
+            "decl_doc"
+          ],
+          [
+            13,
+            false,
+            "decl_doc"
+          ],
+          [
+            17,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "OddCirculant/Proof.lean": {
+        "code_sha256": "6555174cb3162f57e566ef3e8f6981c068568cd2178437a8435b57483c6aee9d",
+        "code_lines": 2916,
+        "doc_slots": [
+          [
+            38,
+            false,
+            "mod_doc"
+          ],
+          [
+            40,
+            false,
+            "decl_doc"
+          ],
+          [
+            42,
+            false,
+            "decl_doc"
+          ],
+          [
+            47,
+            false,
+            "mod_doc"
+          ],
+          [
+            77,
+            false,
+            "decl_doc"
+          ],
+          [
+            81,
+            false,
+            "decl_doc"
+          ],
+          [
+            101,
+            false,
+            "decl_doc"
+          ],
+          [
+            115,
+            false,
+            "decl_doc"
+          ],
+          [
+            146,
+            false,
+            "decl_doc"
+          ],
+          [
+            169,
+            false,
+            "decl_doc"
+          ],
+          [
+            188,
+            false,
+            "decl_doc"
+          ],
+          [
+            199,
+            false,
+            "decl_doc"
+          ],
+          [
+            228,
+            false,
+            "decl_doc"
+          ],
+          [
+            241,
+            false,
+            "mod_doc"
+          ],
+          [
+            253,
+            false,
+            "decl_doc"
+          ],
+          [
+            343,
+            false,
+            "decl_doc"
+          ],
+          [
+            350,
+            false,
+            "decl_doc"
+          ],
+          [
+            368,
+            false,
+            "decl_doc"
+          ],
+          [
+            371,
+            false,
+            "decl_doc"
+          ],
+          [
+            392,
+            false,
+            "decl_doc"
+          ],
+          [
+            425,
+            false,
+            "mod_doc"
+          ],
+          [
+            475,
+            false,
+            "decl_doc"
+          ],
+          [
+            510,
+            false,
+            "decl_doc"
+          ],
+          [
+            517,
+            false,
+            "decl_doc"
+          ],
+          [
+            521,
+            false,
+            "decl_doc"
+          ],
+          [
+            533,
+            false,
+            "mod_doc"
+          ],
+          [
+            536,
+            false,
+            "decl_doc"
+          ],
+          [
+            585,
+            false,
+            "decl_doc"
+          ],
+          [
+            594,
+            false,
+            "mod_doc"
+          ],
+          [
+            616,
+            false,
+            "decl_doc"
+          ],
+          [
+            658,
+            false,
+            "mod_doc"
+          ],
+          [
+            690,
+            false,
+            "decl_doc"
+          ],
+          [
+            715,
+            false,
+            "mod_doc"
+          ],
+          [
+            717,
+            false,
+            "mod_doc"
+          ],
+          [
+            727,
+            false,
+            "decl_doc"
+          ],
+          [
+            740,
+            false,
+            "decl_doc"
+          ],
+          [
+            765,
+            false,
+            "mod_doc"
+          ],
+          [
+            785,
+            false,
+            "mod_doc"
+          ],
+          [
+            795,
+            false,
+            "decl_doc"
+          ],
+          [
+            865,
+            false,
+            "decl_doc"
+          ],
+          [
+            964,
+            false,
+            "decl_doc"
+          ],
+          [
+            989,
+            false,
+            "mod_doc"
+          ],
+          [
+            1068,
+            false,
+            "decl_doc"
+          ],
+          [
+            1112,
+            false,
+            "decl_doc"
+          ],
+          [
+            1196,
+            false,
+            "mod_doc"
+          ],
+          [
+            1309,
+            false,
+            "decl_doc"
+          ],
+          [
+            1606,
+            false,
+            "mod_doc"
+          ],
+          [
+            1725,
+            false,
+            "mod_doc"
+          ],
+          [
+            1826,
+            false,
+            "decl_doc"
+          ],
+          [
+            1862,
+            false,
+            "mod_doc"
+          ],
+          [
+            1868,
+            false,
+            "decl_doc"
+          ],
+          [
+            1869,
+            false,
+            "decl_doc"
+          ],
+          [
+            2007,
+            false,
+            "decl_doc"
+          ],
+          [
+            2020,
+            false,
+            "mod_doc"
+          ],
+          [
+            2080,
+            false,
+            "decl_doc"
+          ],
+          [
+            2266,
+            false,
+            "decl_doc"
+          ],
+          [
+            2376,
+            false,
+            "decl_doc"
+          ],
+          [
+            2464,
+            false,
+            "decl_doc"
+          ],
+          [
+            2639,
+            false,
+            "decl_doc"
+          ],
+          [
+            2712,
+            false,
+            "decl_doc"
+          ],
+          [
+            2756,
+            false,
+            "mod_doc"
+          ],
+          [
+            2841,
+            false,
+            "decl_doc"
+          ],
+          [
+            2886,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "OddCirculant/Verify.lean": {
+        "code_sha256": "35d140501789c8f5c6c7403b86e49a014388950a525811dcc72a3c16f64af3f5",
+        "code_lines": 202,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      }
+    }
+  },
+  "core_definitions": [
+    {
+      "name": "OddMetamourPeriodsOfCirculantGraphsCycles.metamourGraph",
+      "role": "core",
+      "prose_ref": "Metamour (2-distance) graph operator M(G) (Section 2)",
+      "note": "SimpleGraph.fromRel (fun x y => G.edist x y = 2): same vertex set, joining pairs at exact graph distance 2."
+    },
+    {
+      "name": "OddMetamourPeriodsOfCirculantGraphsCycles.signedDoublingSet",
+      "role": "core",
+      "prose_ref": "Signed doubling set and order mu(n) (Section 2)",
+      "note": "Set of positive integers j with 2^j congruent to 1 or -1 modulo n; its least element is the signed doubling order mu(n)."
+    },
+    {
+      "name": "OddCirculant.Sym",
+      "role": "core",
+      "prose_ref": "Negation-symmetric connection set S = -S (Section 2)",
+      "note": "Closure of a finite subset of an additive commutative group under negation."
+    }
+  ],
+  "sanity_witnesses": [],
+  "theorem_signatures": [
+    {
+      "claim_id": "thm_classification",
+      "decl": "OddCirculant.classification",
+      "applicability": "instantiable",
+      "assumptions_plain": "p >= 3 is any integer (prime or composite), S is a negation-symmetric subset of Z/pZ \\ {0} whose circulant graph is connected, and k is a natural number.",
+      "witness_status": "verified",
+      "witness_decl": "OddCirculant.Sanity.classification_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    }
+  ],
+  "type_trap_audit": [],
+  "external_artifacts": [],
+  "claims": [
+    {
+      "id": "thm_classification",
+      "tex_label": "thm:classification",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every integer n >= 3, every negation-symmetric subset S of (Z/nZ) \\ {0} generating a connected circulant graph, and every odd integer k >= 3, the minimal labelled metamour period of Cay(Z/nZ, S) equals k iff either n is odd, S = {d, -d} for a unit d, and k = mu(n), or n = 11, S = {d, -d, 2d, -2d} for a unit d, and k = 5.",
+      "tier": "lean_kernel",
+      "lean_decl": "OddCirculant.classification",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel; axioms propext, Classical.choice, Quot.sound; definitions of Section 2; hypotheses as stated.",
+      "artifact_ids": []
+    }
+  ]
+}
